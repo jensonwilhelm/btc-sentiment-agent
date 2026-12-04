@@ -223,5 +223,20 @@
   "ob_imbalance_2": 0.1925686587436355,
   "taker_imbalance": -0.018485718249310484,
   "etf_5d": -936.7
+ },
+ {
+  "date": "2026-12-04",
+  "price": 48486,
+  "score": -23.6,
+  "label": "Bearish lean",
+  "social_sentiment": -0.057315857414940385,
+  "news_sentiment": -0.3787116564417178,
+  "social_n": 30,
+  "fear_greed": 6,
+  "funding_ann": 0.08508976822230131,
+  "oi_usd": 5156589136.625844,
+  "ob_imbalance_2": 0.10530340376169313,
+  "taker_imbalance": 0.03480717758889601,
+  "etf_5d": -1263.3
  }
 ]
