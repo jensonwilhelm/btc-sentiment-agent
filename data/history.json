@@ -271,17 +271,17 @@
  },
  {
   "date": "2026-12-08",
-  "price": 47151,
-  "score": -17.0,
+  "price": 47432,
+  "score": -25.4,
   "label": "Bearish lean",
-  "social_sentiment": 0.1985302264363116,
-  "news_sentiment": -0.19809591836734694,
-  "social_n": 30,
+  "social_sentiment": -0.030485769221805303,
+  "news_sentiment": -0.21456887417218545,
+  "social_n": 150,
   "fear_greed": 7,
-  "funding_ann": 0.0428661041784805,
-  "oi_usd": 4601281566.128026,
-  "ob_imbalance_2": -0.006352045470516254,
-  "taker_imbalance": -0.09702537426831022,
-  "etf_5d": -1031.7
+  "funding_ann": 0.05059214084300034,
+  "oi_usd": 4455767712.379644,
+  "ob_imbalance_2": -0.020104358785527958,
+  "taker_imbalance": -0.025359018456913223,
+  "etf_5d": -861.2
  }
 ]
