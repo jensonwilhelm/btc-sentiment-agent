@@ -376,17 +376,17 @@
  },
  {
   "date": "2026-12-16",
-  "price": 44744,
-  "score": -8.7,
+  "price": 43783,
+  "score": -13.5,
   "label": "Neutral / mixed",
-  "social_sentiment": 0.0413440266511771,
-  "news_sentiment": -0.2293128,
-  "social_n": 150,
+  "social_sentiment": 0.12068763649008926,
+  "news_sentiment": -0.2539510638297872,
+  "social_n": 30,
   "fear_greed": 6,
-  "funding_ann": -0.11143628708881703,
-  "oi_usd": 4122634411.7153845,
-  "ob_imbalance_2": -0.015262732086254824,
-  "taker_imbalance": 0.04135348570911642,
-  "etf_5d": -600.7
+  "funding_ann": 0.0748969733469872,
+  "oi_usd": 4377367637.312065,
+  "ob_imbalance_2": -0.025475781216354035,
+  "taker_imbalance": 0.027817818818335602,
+  "etf_5d": -777.8
  }
 ]
