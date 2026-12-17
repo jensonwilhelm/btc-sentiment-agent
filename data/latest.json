@@ -1,47 +1,41 @@
 {
- "generated_at": "2026-12-16T21:13:05.519892+00:00",
- "date": "2026-12-16",
+ "generated_at": "2026-12-17T17:57:40.259548+00:00",
+ "date": "2026-12-17",
  "sample": false,
  "prices": {
   "source": "coingecko",
-  "spot": 43783,
-  "change_24h": -3.41369,
-  "change_7d": -12.2268,
-  "change_30d": -32.6358,
-  "market_cap": 880953977791,
-  "volume_24h": 33500184040,
-  "high_24h": 45324,
+  "spot": 46207,
+  "change_24h": 8.10694,
+  "change_7d": -3.1943,
+  "change_30d": -28.6375,
+  "market_cap": 929881582270,
+  "volume_24h": 32678883417,
+  "high_24h": 46162,
   "low_24h": 42516,
   "ath": 126080,
-  "ath_change_pct": -65.27348,
+  "ath_change_pct": -63.35126,
   "ath_date": "2025-10-06",
-  "btc_dominance": 53.13508473229914,
-  "total_crypto_mcap": 1655270203350.4712,
+  "btc_dominance": 53.37060423727274,
+  "total_crypto_mcap": 1743315050714.0398,
   "history_source": "coingecko"
  },
  "technicals": {
-  "sma20": 51456.00728224513,
-  "sma50": 62943.0394854707,
-  "sma200": 69424.20971654872,
-  "rsi14": 27.04648748362075,
-  "macd": -5092.841659943217,
-  "macd_signal": -5243.919777670742,
-  "macd_hist": 151.07811772752575,
-  "realized_vol_30d": 82.25280727310087,
-  "return_7d": -7.439973654768039,
-  "return_30d": -32.95925313132795,
-  "return_90d": -42.504292995737046,
+  "sma20": 50764.298232766676,
+  "sma50": 62260.547182919334,
+  "sma200": 69288.48928204655,
+  "rsi14": 33.77705878003478,
+  "macd": -4843.458878823352,
+  "macd_signal": -5157.814657950596,
+  "macd_hist": 314.3557791272433,
+  "realized_vol_30d": 84.16025337056834,
+  "return_7d": -8.368923250859083,
+  "return_30d": -28.74075823323785,
+  "return_90d": -39.499423862205084,
   "high_365d": 96898.76071081961,
-  "drawdown_from_high_pct": -54.81763872836618,
+  "drawdown_from_high_pct": -52.31609413152193,
   "low_365d": 43042.3858409438,
-  "mayer_multiple": 0.6306322867894645,
+  "mayer_multiple": 0.666851223397092,
   "chart": [
-   {
-    "date": "2026-06-20",
-    "close": 63489.81,
-    "sma50": 72689.39,
-    "sma200": null
-   },
    {
     "date": "2026-06-21",
     "close": 64253.4,
@@ -124,7 +118,7 @@
     "date": "2026-07-04",
     "close": 62553.61,
     "sma50": 67370.89,
-    "sma200": 74931.73
+    "sma200": null
    },
    {
     "date": "2026-07-05",
@@ -1112,99 +1106,105 @@
    },
    {
     "date": "2026-12-16",
-    "close": 43781.15,
-    "sma50": 62943.04,
-    "sma200": 69424.21
+    "close": 44252.25,
+    "sma50": 62952.46,
+    "sma200": 69426.57
+   },
+   {
+    "date": "2026-12-17",
+    "close": 46205.11,
+    "sma50": 62260.55,
+    "sma200": 69288.49
    }
   ]
  },
  "sentiment": {
   "social": {
    "n": 30,
-   "weighted_mean": 0.12068763649008926,
-   "bullish_pct": 50.0,
-   "bearish_pct": 30.0,
-   "neutral_pct": 20.0
+   "weighted_mean": 0.2631550256901167,
+   "bullish_pct": 86.66666666666667,
+   "bearish_pct": 10.0,
+   "neutral_pct": 3.3333333333333335
   },
   "news": {
-   "n": 141,
-   "weighted_mean": -0.2539510638297872,
-   "bullish_pct": 24.113475177304963,
-   "bearish_pct": 58.86524822695035,
-   "neutral_pct": 17.02127659574468
+   "n": 134,
+   "weighted_mean": -0.1108179104477612,
+   "bullish_pct": 26.865671641791046,
+   "bearish_pct": 44.776119402985074,
+   "neutral_pct": 28.35820895522388
   },
   "by_source": {
    "StockTwits": {
     "n": 30,
-    "weighted_mean": 0.12068763649008926,
-    "bullish_pct": 50.0,
-    "bearish_pct": 30.0,
-    "neutral_pct": 20.0
+    "weighted_mean": 0.2631550256901167,
+    "bullish_pct": 86.66666666666667,
+    "bearish_pct": 10.0,
+    "neutral_pct": 3.3333333333333335
    },
    "News": {
-    "n": 141,
-    "weighted_mean": -0.2539510638297872,
-    "bullish_pct": 24.113475177304963,
-    "bearish_pct": 58.86524822695035,
-    "neutral_pct": 17.02127659574468
+    "n": 134,
+    "weighted_mean": -0.1108179104477612,
+    "bullish_pct": 26.865671641791046,
+    "bearish_pct": 44.776119402985074,
+    "neutral_pct": 28.35820895522388
    }
   },
   "by_channel": {
    "News \u00b7 Bitcoin Magazine": {
     "n": 10,
-    "weighted_mean": 0.09351000000000001,
+    "weighted_mean": 0.14435,
     "bullish_pct": 60.0,
-    "bearish_pct": 40.0,
-    "neutral_pct": 0.0
+    "bearish_pct": 20.0,
+    "neutral_pct": 20.0
    },
    "News \u00b7 CoinDesk": {
-    "n": 8,
-    "weighted_mean": -0.1856625,
-    "bullish_pct": 12.5,
-    "bearish_pct": 75.0,
-    "neutral_pct": 12.5
+    "n": 5,
+    "weighted_mean": 0.09792,
+    "bullish_pct": 40.0,
+    "bearish_pct": 40.0,
+    "neutral_pct": 20.0
    },
    "News \u00b7 Cointelegraph": {
-    "n": 6,
-    "weighted_mean": -0.22998333333333335,
-    "bullish_pct": 16.666666666666664,
-    "bearish_pct": 50.0,
-    "neutral_pct": 33.33333333333333
+    "n": 7,
+    "weighted_mean": -0.30764285714285716,
+    "bullish_pct": 28.57142857142857,
+    "bearish_pct": 57.14285714285714,
+    "neutral_pct": 14.285714285714285
    },
    "News \u00b7 CryptoSlate": {
-    "n": 5,
-    "weighted_mean": 0.21214,
-    "bullish_pct": 60.0,
-    "bearish_pct": 40.0,
+    "n": 4,
+    "weighted_mean": -0.3415,
+    "bullish_pct": 0.0,
+    "bearish_pct": 100.0,
     "neutral_pct": 0.0
    },
    "News \u00b7 Decrypt": {
-    "n": 8,
-    "weighted_mean": -0.191,
+    "n": 4,
+    "weighted_mean": -0.54605,
     "bullish_pct": 25.0,
-    "bearish_pct": 50.0,
-    "neutral_pct": 25.0
+    "bearish_pct": 75.0,
+    "neutral_pct": 0.0
    },
    "News \u00b7 Google News": {
-    "n": 97,
-    "weighted_mean": -0.3166216494845361,
-    "bullish_pct": 20.618556701030926,
-    "bearish_pct": 61.855670103092784,
-    "neutral_pct": 17.525773195876287
+    "n": 99,
+    "weighted_mean": -0.09565757575757576,
+    "bullish_pct": 24.242424242424242,
+    "bearish_pct": 41.41414141414141,
+    "neutral_pct": 34.34343434343434
    },
    "News \u00b7 The Block": {
-    "n": 7,
-    "weighted_mean": -0.38534285714285715,
-    "bullish_pct": 14.285714285714285,
-    "bearish_pct": 57.14285714285714,
-    "neutral_pct": 28.57142857142857
+    "n": 5,
+    "weighted_mean": -0.32178,
+    "bullish_pct": 20.0,
+    "bearish_pct": 80.0,
+    "neutral_pct": 0.0
    },
    "StockTwits \u00b7 BTC.X": {
     "n": 30,
-    "weighted_mean": 0.12068763649008926,
-    "bullish_pct": 50.0,
-    "bearish_pct": 30.0,
-    "neutral_pct": 20.0
+    "weighted_mean": 0.2631550256901167,
+    "bullish_pct": 86.66666666666667,
+    "bearish_pct": 10.0,
+    "neutral_pct": 3.3333333333333335
    }
   },
   "top_bullish": [
@@ -1213,11 +1213,11 @@
     "channel": "BTC.X",
     "kind": "message",
     "title": "",
-    "text": "$NVDA $SPY $ETH.X $BTC.X $BMNR",
-    "url": "https://stocktwits.com/message/671825103",
-    "score": 10,
+    "text": "$DJT $SPY $QQQ $BTC.X On Kalshi's KXTRUMPRESIGN market, traders put roughly a 22%\u201324% chance on Donald Trump resigning before his term ends (around 24\u00a2 Yes / 77\u00a2 No, with over $926,000 in volume). The real question is can he convince Vance to pardon him or will Trump try to pardon himself? Next prediction to watch for is how many NEW felonies will he be convicted of? \ud83e\udd14",
+    "url": "https://stocktwits.com/message/671906961",
+    "score": 1,
     "comments": 0,
-    "sentiment": 0.4,
+    "sentiment": 0.644,
     "thread": null
    },
    {
@@ -1225,8 +1225,8 @@
     "channel": "BTC.X",
     "kind": "message",
     "title": "",
-    "text": "Privacy\u2026 $NVDA $SPY $ETH.X $BTC.X $BMNR",
-    "url": "https://stocktwits.com/message/671825539",
+    "text": "$BTC.X 47k by close",
+    "url": "https://stocktwits.com/message/671904298",
     "score": 4,
     "comments": 0,
     "sentiment": 0.4,
@@ -1237,47 +1237,47 @@
     "channel": "BTC.X",
     "kind": "message",
     "title": "",
-    "text": "$BTC.X who er s Warren buffet ? An dinosaur from the past\ud83d\ude80\ud83e\udd73\ud83d\ude80\ud83e\udd73\ud83d\ude80\ud83d\ude02\ud83d\ude02\ud83d\ude02",
-    "url": "https://stocktwits.com/message/671827517",
+    "text": "$BTC.X you like that number ?",
+    "url": "https://stocktwits.com/message/671904380",
+    "score": 1,
+    "comments": 0,
+    "sentiment": 0.6108,
+    "thread": null
+   },
+   {
+    "source": "StockTwits",
+    "channel": "BTC.X",
+    "kind": "message",
+    "title": "",
+    "text": "$BTC.X $COIN and \u201cTHEY\u201d were so successful in trapping the bears.",
+    "url": "https://stocktwits.com/message/671905400",
+    "score": 1,
+    "comments": 0,
+    "sentiment": 0.5949,
+    "thread": null
+   },
+   {
+    "source": "StockTwits",
+    "channel": "BTC.X",
+    "kind": "message",
+    "title": "",
+    "text": "They all want to pump more $ETH.X $BTC.X $BMNR",
+    "url": "https://stocktwits.com/message/671904655",
+    "score": 1,
+    "comments": 0,
+    "sentiment": 0.5806,
+    "thread": null
+   },
+   {
+    "source": "StockTwits",
+    "channel": "BTC.X",
+    "kind": "message",
+    "title": "",
+    "text": "$BTC.X bears be like. It can't hit 46k. Also bears. It can't hit 47k \ud83e\udd23\ud83e\udd23\ud83e\udd23\ud83e\udd23\ud83e\udd23\ud83e\udd23 fegs",
+    "url": "https://stocktwits.com/message/671906293",
     "score": 0,
     "comments": 0,
-    "sentiment": 0.8585,
-    "thread": null
-   },
-   {
-    "source": "StockTwits",
-    "channel": "BTC.X",
-    "kind": "message",
-    "title": "",
-    "text": "$BTC.X never forget, it ain\u2019t over till",
-    "url": "https://stocktwits.com/message/671824660",
-    "score": 1,
-    "comments": 0,
-    "sentiment": 0.4848,
-    "thread": null
-   },
-   {
-    "source": "StockTwits",
-    "channel": "BTC.X",
-    "kind": "message",
-    "title": "",
-    "text": "$BTC.X Its time to open credit cards in your parents, wife and kids names preferably without them knowing and take cash advances to buy more on leverage right now.",
-    "url": "https://stocktwits.com/message/671824594",
-    "score": 2,
-    "comments": 0,
-    "sentiment": 0.3818,
-    "thread": null
-   },
-   {
-    "source": "StockTwits",
-    "channel": "BTC.X",
-    "kind": "message",
-    "title": "",
-    "text": "$BTC.X Made $24,000 on NBIS today @Doctorwho. Hope you are making money",
-    "url": "https://stocktwits.com/message/671826280",
-    "score": 1,
-    "comments": 0,
-    "sentiment": 0.4404,
+    "sentiment": 0.8782,
     "thread": null
    }
   ],
@@ -1287,11 +1287,23 @@
     "channel": "BTC.X",
     "kind": "message",
     "title": "",
-    "text": "$BTC.X As Warren Buffet used to say, bitcoin is a worthless set of numbers. As more hodlers come to terms with this really, Bitcoin will gradually go back to zero. A set of numbers with no value and no use and now susceptible to being unlocked.",
-    "url": "https://stocktwits.com/message/671827424",
+    "text": "$SPY up $90K on SPY calls at open, sold and bought 0DTE puts. I think ill quit gambling for a while. $NVDA $BTC.X $TSLA",
+    "url": "https://stocktwits.com/message/671905080",
+    "score": 5,
+    "comments": 0,
+    "sentiment": -0.4215,
+    "thread": null
+   },
+   {
+    "source": "StockTwits",
+    "channel": "BTC.X",
+    "kind": "message",
+    "title": "",
+    "text": "$BTC.X banks and \u201dmarket makers\u201d are criminal entities",
+    "url": "https://stocktwits.com/message/671904787",
     "score": 1,
     "comments": 0,
-    "sentiment": -0.765,
+    "sentiment": -0.5267,
     "thread": null
    },
    {
@@ -1299,74 +1311,26 @@
     "channel": "BTC.X",
     "kind": "message",
     "title": "",
-    "text": "$NVDA $300B with what fuck $BTC.X ?? US debt is @ $40T moving to $50T by 2030 !!",
-    "url": "https://stocktwits.com/message/671826357",
-    "score": 0,
+    "text": "$BTC.X $ETH.X Tether (USDT) market cap has hit its 20 month EMA. Historically, that has been more or less the end of the bear market - look at 2018 and 2022. Of course, this time could be different.",
+    "url": "https://stocktwits.com/message/671904403",
+    "score": 3,
     "comments": 0,
-    "sentiment": -0.7936,
-    "thread": null
-   },
-   {
-    "source": "StockTwits",
-    "channel": "BTC.X",
-    "kind": "message",
-    "title": "",
-    "text": "$BTC.X Crypto woes.",
-    "url": "https://stocktwits.com/message/671826234",
-    "score": 0,
-    "comments": 0,
-    "sentiment": -0.6202,
-    "thread": null
-   },
-   {
-    "source": "StockTwits",
-    "channel": "BTC.X",
-    "kind": "message",
-    "title": "",
-    "text": "$BTC.X \u2026you lose your shirt.",
-    "url": "https://stocktwits.com/message/671825139",
-    "score": 0,
-    "comments": 0,
-    "sentiment": -0.4019,
-    "thread": null
-   },
-   {
-    "source": "StockTwits",
-    "channel": "BTC.X",
-    "kind": "message",
-    "title": "",
-    "text": "$KEEL After 12 straight red weeks KEEL trades at $1.39 at this post and is currently having a green week. This is after a strong bounce from $1.13 earlier in the week and sharp rejection from $1.80 earlier in the month. It takes two weeks to reverse a trend. Could this be week one? $BTC.X $RIOT $CLSK",
-    "url": "https://stocktwits.com/message/671825434",
-    "score": 0,
-    "comments": 0,
-    "sentiment": -0.3885,
-    "thread": null
-   },
-   {
-    "source": "StockTwits",
-    "channel": "BTC.X",
-    "kind": "message",
-    "title": "",
-    "text": "$BTC.X fascinating how to AI trade has now decoupled from bitcoin and in fact is a threat to the existence of bitcoin $ETH.X and crypto",
-    "url": "https://stocktwits.com/message/671827393",
-    "score": 0,
-    "comments": 0,
-    "sentiment": -0.3871,
+    "sentiment": -0.3612,
     "thread": null
    }
   ],
   "top_headlines": [
    {
     "source": "News",
-    "channel": "Google News",
+    "channel": "CryptoSlate",
     "kind": "headline",
-    "title": "Lyn Alden Backs Bitcoin Over Gold, but Says It's 'Not a Free Lunch' - Benzinga",
-    "text": "Lyn Alden Backs Bitcoin Over Gold, but Says It's 'Not a Free Lunch' Benzinga",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOFFQNnh3RlZna2xFUjFGWThxMGpIc1g3LXRaV0prV3h0RnJ3c3NxQnVmTF9SSkttUTUtT0RoNmE3Q3NvNi1FeUg0Wng3emRyNzV4YnJTS1dqVXc1dTI5dUw1QjVmUlFSLWRxUHVRdFNfVFBWSGdOYllXcWdia1lfOWYyTWc5TjBZRGlQZGw0dFc3WEs2TGRoa2FWTUhWMkpwOWhFcjdZY190dHdYMXkyeU5namJyWUx3bS13WS1XVTkzNjg?oc=5",
+    "title": "EU threatens court action against Poland and Romania over unfinished crypto rules",
+    "text": "The EU gave both governments two months to respond. For customers, the route starts with the company holding their Bitcoin. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "url": "https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/",
     "score": 0,
     "comments": 0,
-    "created": "2026-12-16T21:05:06+00:00",
-    "sentiment": -0.8179,
+    "created": "2026-12-17T17:50:20+00:00",
+    "sentiment": -0.3612,
     "weight": 1.0,
     "method": "vader"
    },
@@ -1374,12 +1338,124 @@
     "source": "News",
     "channel": "Google News",
     "kind": "headline",
-    "title": "Top Cryptocurrencies Drop; Bitcoin Falls Below $44,000 - marketscreener.com",
-    "text": "Top Cryptocurrencies Drop; Bitcoin Falls Below $44,000 marketscreener.com",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVXlER24taG5WOVN6RlhUaklBWHNQSDNBbkM5RUdrZHB0U1l2dHgzd0pnRHlSaTdDWUtoQnhROFo2eGZYNEpLZ2pYYjBiTWVDeXIwdFFieURHZENiQjBneTFqbnhPODFULTE5X2FjQ1lacjJsUXcwRV91SkUyTXh6RjQtbFZFeUlMVFk3b3hybGJzVUtxSEY1amlPejVNdjlVM25idGd2QWE?oc=5",
+    "title": "Nearly 1 million bitcoin moved out of quantum-exposed counts: Where did they go? - Yahoo Finance",
+    "text": "Nearly 1 million bitcoin moved out of quantum-exposed counts: Where did they go? Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGdvYWh1Q25BbWxBUF9UUS1GZWdhOUJ0eTFDck90RThFc1JJTjNKdVpzWFM3cXdha3ZNQmlFNC12M2pIWnJEdWN5MS1zM3oyX09HbmhzWTlsMC16cnVYUnRCSVVra0p0LTkxeFJjV2E1Tk1tdEIzWGtwRVlKVmJvQW1UZWRITWlOdEFmWW5MbDFZcjdjTE80UWxUcmZyZlFQdElYUmQyRmo1RzBxdVEyMDFENW44dWtNSFVpSm4tSjBlalU?oc=5",
     "score": 0,
     "comments": 0,
-    "created": "2026-12-16T20:56:51+00:00",
+    "created": "2026-12-17T17:47:34+00:00",
+    "sentiment": 0.0,
+    "weight": 1.0,
+    "method": "vader"
+   },
+   {
+    "source": "News",
+    "channel": "Google News",
+    "kind": "headline",
+    "title": "Cryptocurrencies Price Prediction: Ethereum, XRP & Bitcoin \u2013 American Wrap 17 December - FXStreet",
+    "text": "Cryptocurrencies Price Prediction: Ethereum, XRP & Bitcoin \u2013 American Wrap 17 December FXStreet",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQT04yaTFhcGhRaTk3VnpOYkVoQjNqM0tHSW9DbDVWeHJkdVh0QUdWWkV5Y0dIcl9IMXdvRmVPX2FLZ0xiMWQ5dU01YVpKYXAwQ0VsZ0xYZXpndjBEZEpkVHZSeTE1Y0p4aWs2NG01a05KZmVwMWt1REdqcVBqVDZCbHAyZGxTYjZlNThoZk10TEJRRWl3TlozX2RYaDhKM1AyYVJZVXhyMWtzVXg4TmJSSjlTQmhvbE1DTjA4dEVUcFlUb3F6aVkyRmdQTThKd1psT2hNS3luNA?oc=5",
+    "score": 0,
+    "comments": 0,
+    "created": "2026-12-17T17:44:13+00:00",
+    "sentiment": 0.0,
+    "weight": 1.0,
+    "method": "vader"
+   },
+   {
+    "source": "News",
+    "channel": "Google News",
+    "kind": "headline",
+    "title": "Bitcoin plans post-quantum signatures by Jan 2027 - Briefs Finance",
+    "text": "Bitcoin plans post-quantum signatures by Jan 2027 Briefs Finance",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOczVUYlVCM0hBUzlZRWM5TkFXZDR4OUhaT1ctM3pUY2VYUE1JU1FnRnNPQUI3NVNnTDVGMGp5ZDl2UGdITktXZGpILXZ1UDJoLWRuMzd6TXpySF9DV2l1WjQ5WFoxQ3Fnc2RURWpYSm95bjZtOFRmbkt5X28yS1RWaktXZGhlVTZOdFZ0RzUzdDhzQQ?oc=5",
+    "score": 0,
+    "comments": 0,
+    "created": "2026-12-17T17:42:00+00:00",
+    "sentiment": 0.0,
+    "weight": 1.0,
+    "method": "vader"
+   },
+   {
+    "source": "News",
+    "channel": "Google News",
+    "kind": "headline",
+    "title": "Bitcoin Climbs 4% Despite Money Leaving Bitcoin ETFs: Can BTC's Rebound Last While ETF Investors Keep Pulling Out? - 24/7 Wall St.",
+    "text": "Bitcoin Climbs 4% Despite Money Leaving Bitcoin ETFs: Can BTC's Rebound Last While ETF Investors Keep Pulling Out? 24/7 Wall St.",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNam9ib3ZRNXdGbkRSaFFFdEE0YVBQa3JkQWV2Z1ZQNFRZdlVIcWxKQ0Y1TFpDbmF0eHJvamtWQ00zTzNCSjM1X1A4RGxMLVV4Z3ZWRkhpc1BScjdVTWtFVFBLMHV0M1FMT00yMHR6cVlQZDBNMF9zWHpHUzh2WEc4ZnJuSTNCcmxPaEhaZ0JyS3E5V3B6YktFNU9OUEE3SjM1cGJtZ2VScEhMVndHc0tWRlRfTGQzTjMzWElCOGRnTlpJLXpHWkpsN0R1SkxoZGhPN19LTG9MUDRSeVlJMkxDZ3BOS1lfc19WcTVvRTlnX0pWS0c0WjgtVFp0enpEQQ?oc=5",
+    "score": 0,
+    "comments": 0,
+    "created": "2026-12-17T17:41:00+00:00",
+    "sentiment": 0.8611,
+    "weight": 1.0,
+    "method": "vader"
+   },
+   {
+    "source": "News",
+    "channel": "Cointelegraph",
+    "kind": "headline",
+    "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+    "text": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
+    "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+    "score": 0,
+    "comments": 0,
+    "created": "2026-12-17T17:35:38+00:00",
+    "sentiment": 0.1779,
+    "weight": 1.0,
+    "method": "vader"
+   },
+   {
+    "source": "News",
+    "channel": "Google News",
+    "kind": "headline",
+    "title": "CleanSpark Offloads 7,442 Bitcoin for $372 Million to Bankroll Texas Data Center Buildout - BigGo Finance",
+    "text": "CleanSpark Offloads 7,442 Bitcoin for $372 Million to Bankroll Texas Data Center Buildout BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhR0J1OEFySkRmelRnQ0FHbDluQ2RrSkhocnZ2TWh6WVFVbUlOd1IzM0tKUGZfVFRmQUxJTE02eU90OXVDVHZRZ0NLa1hmZ1B4OWZyQU81a1FHTTBkcU1kal9rSmxXWkhhQTFhbWkyUUd4Z3pCMnc?oc=5",
+    "score": 0,
+    "comments": 0,
+    "created": "2026-12-17T17:35:00+00:00",
+    "sentiment": 0.0,
+    "weight": 1.0,
+    "method": "vader"
+   },
+   {
+    "source": "News",
+    "channel": "Google News",
+    "kind": "headline",
+    "title": "Bitcoin Hits $45,000 as Dollar Hovers Near 21-Month High - Benzinga",
+    "text": "Bitcoin Hits $45,000 as Dollar Hovers Near 21-Month High Benzinga",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc2lEYXY2RzBDYzJUdnRuSVVnRjh0UnVLMUxQV3plVzlndHdVOUt4YU8xc3ItZ3dXMXhET3piQmZMYTVDUGhqZFptWWZPNFRGcGYwQ1YwTFhXXzY4RUx5b3JCdmVDaWNoZllSTTMwVWVIRGxfMFVwY2hrWERpQnZHd2l0cEw5bnRuR3lHTGZSbjBwWlFLNWI5VjNCTU5jRjdoV19lNGxFaDcwV1Ryb1RXdm9DZmtIcDQ?oc=5",
+    "score": 0,
+    "comments": 0,
+    "created": "2026-12-17T17:30:10+00:00",
+    "sentiment": 0.0,
+    "weight": 1.0,
+    "method": "vader"
+   },
+   {
+    "source": "News",
+    "channel": "Google News",
+    "kind": "headline",
+    "title": "Baltimore probe links 45% of cash fed into Bitstop bitcoin ATMs to fraud - The Cool Down",
+    "text": "Baltimore probe links 45% of cash fed into Bitstop bitcoin ATMs to fraud The Cool Down",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMGQ3dmRjenVlX1lBZXNWcVVzdEdEMVl6NEhhQ3ZTOU8wT3IzNnZMTWh4empIdzNXaVBGMEYyeE50NlVMdFJhblB3VW1OYmQ0RHR6QU9aVU1KcktmbjczYVRhaUdfUzQxTnBwZEZJZTFacllrWTlmM2FVcXp0TlQzUXNvcDM1Nl9j?oc=5",
+    "score": 0,
+    "comments": 0,
+    "created": "2026-12-17T17:24:00+00:00",
+    "sentiment": -0.6124,
+    "weight": 1.0,
+    "method": "vader"
+   },
+   {
+    "source": "News",
+    "channel": "Google News",
+    "kind": "headline",
+    "title": "Why Bitcoin Is Up Today - The Motley Fool",
+    "text": "Why Bitcoin Is Up Today The Motley Fool",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMa2lDUWZwVnM2RGZhbFhnZTBjUUVsd0Q4MTVmdTA4RzVhN3Q2YktHTkxlOVVwZDhkdUpDcnNJUVQ4ZXpmSXJTdU9ic3BwLU9FbGFTSFNwUTNiZ1RUMmhBMExwb1o4d25CZjhkNkFteXh5R3Ey?oc=5",
+    "score": 0,
+    "comments": 0,
+    "created": "2026-12-17T17:15:02+00:00",
     "sentiment": -0.7003,
     "weight": 1.0,
     "method": "vader"
@@ -1388,12 +1464,96 @@
     "source": "News",
     "channel": "Google News",
     "kind": "headline",
-    "title": "Bitcoin High Income ETF declares monthly distribution of $0.3878 - TradingView",
-    "text": "Bitcoin High Income ETF declares monthly distribution of $0.3878 TradingView",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcy1DYkVmb2Z1aGVPTGc5LWVBVGExR0Y0MXM2aU00aEluZWF1SlN2cWlNeWFzOFJIOHhkZlVBLVBGZVJpbmZZQ1ZJa3ZGR2NiYmtNSGNBcXE0QzBCYmhOQjdUbDljQkdERFZuTURYdWdQNWU1TnBGeWZVekxjbGpQYlFDYVo4MDdpMEdwMDY1UXVHUUJDekdqMzFmRFdSZFY4V2xTRGpVX0ZjbS1CVFJzdVBNUW5IM3R0Mkl4U1V2dXZXVHN0?oc=5",
+    "title": "Bitcoin Price Rebounds Above $46K, but Analysts Warn of Another Potential Sell-Off - Bitcoin News",
+    "text": "Bitcoin Price Rebounds Above $46K, but Analysts Warn of Another Potential Sell-Off Bitcoin News",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUXJjTjFuLXhnV0plaEJUcng1U2xNdlNzdlVWa3dPX3pURXluVDZRczlJRkRDUWxPTFpfQkE0R2h2Y0J1bzAzNmNBQ29BTTgtVTQtVk56cTdCMktpbGlpeEI5UTFpUm5RcUI4VWZTU3QtZk9COUl2VjNYZFlCeEY4ODdSa0RRSWZ0ZnB3STBtOWRTQk1VOVc4ekNmd1B1b0FZeWkyY0t2ckM?oc=5",
     "score": 0,
     "comments": 0,
-    "created": "2026-12-16T20:46:17+00:00",
+    "created": "2026-12-17T17:14:12+00:00",
+    "sentiment": -0.7964,
+    "weight": 1.0,
+    "method": "vader"
+   },
+   {
+    "source": "News",
+    "channel": "Google News",
+    "kind": "headline",
+    "title": "What Does Strategy (MSTR) Moving $1.18 Billion In Bitcoin Mean Now? - Yahoo Finance",
+    "text": "What Does Strategy (MSTR) Moving $1.18 Billion In Bitcoin Mean Now? Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaDJZQ1dfb21fbHV6Zi1hM0tjcEtfVnlyaTJiQXBLYXdodEdmVlphSjBvNThtWGZTdlE4MC1nVHg0R1dOazBYb19aQzlyUm5xRFpYbXdGLXFxalliS1FBMi1MYTdjZ3diY1dkNEE0RmJEMzYxN1JaMm5BQU5IRVpXLU0zY2lNZXo5TWJQUkkzYWs5NVhoWG1j?oc=5",
+    "score": 0,
+    "comments": 0,
+    "created": "2026-12-17T17:13:45+00:00",
+    "sentiment": 0.0,
+    "weight": 1.0,
+    "method": "vader"
+   },
+   {
+    "source": "News",
+    "channel": "Google News",
+    "kind": "headline",
+    "title": "Charles Hoskinson flags Bitcoin's biggest quantum risk - Yahoo Finance",
+    "text": "Charles Hoskinson flags Bitcoin's biggest quantum risk Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRXVfREV4V2V2eU5HOWUzd3VmYklLeTNIdXVIaFAwODZzME96eG42Yjc2WnE2cHBTQ0F2d1RsY3RwcnlCWXlkUGhvRlYxVi1MWE4zOTFSdzNBdzUxbGZhZF9naUZzMWF4ZnBFRmhPQ3ZaUEwzOU1fcXkwVVJ5bXdqaDBOM2FnWDhoVDBNOE85VUdYQjJOSUVEcGM4dDZJemNwVVNnOE1HSGM?oc=5",
+    "score": 0,
+    "comments": 0,
+    "created": "2026-12-17T17:00:00+00:00",
+    "sentiment": -0.4939,
+    "weight": 1.0,
+    "method": "vader"
+   },
+   {
+    "source": "News",
+    "channel": "Google News",
+    "kind": "headline",
+    "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65% - The Block",
+    "text": "Bitcoin Fell 32%. Tokenized Assets Grew 65% The Block",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWGcxbnFTMXBWRTlNTW1rNkhzWkcyR1c4dHAyN3V4dzk2SzRBSFFnYXFQQVdPbWkyTGl1MndyZTNYZFdUV0EzeF9sQTNnSUdPbzFMSUpwOXVXZ0FpamJxX3RBRW1MOFc2MmNwZ1YyeDFyRmRkU2E0TzNsUzBOUHIzaEpxMEFiSG5hMWFId0NxdEJsTW4yWTdCZGVLVWRYTnoxdXpHc2o2ZkpRemRsYXN4al9fNXBSUWM?oc=5",
+    "score": 0,
+    "comments": 0,
+    "created": "2026-12-17T17:00:00+00:00",
+    "sentiment": -0.5267,
+    "weight": 1.0,
+    "method": "vader"
+   },
+   {
+    "source": "News",
+    "channel": "Bitcoin Magazine",
+    "kind": "headline",
+    "title": "European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin",
+    "text": "Bitcoin Magazine European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin The European Central Bank raised its deposit rate to 2.75% on Thursday as staff lifted their inflation forecasts, while the Bank of England held at 4% but said a further increase \u201cas soon as February is possible.\u201d This post European Central Bank Raises Rates and Bank of England Holds ",
+    "url": "https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england",
+    "score": 0,
+    "comments": 0,
+    "created": "2026-12-17T16:55:00+00:00",
+    "sentiment": 0.1901,
+    "weight": 1.0,
+    "method": "vader"
+   },
+   {
+    "source": "News",
+    "channel": "Google News",
+    "kind": "headline",
+    "title": "ECB Hikes Rates As Bank Of England Holds, Bitcoin In Focus - Bitcoin Magazine",
+    "text": "ECB Hikes Rates As Bank Of England Holds, Bitcoin In Focus Bitcoin Magazine",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DWllQRDBFb1JqMzdtd0xDOHZ5N1JNbFMtVUFOZ3gtZ01PcHZoLUkyS1RxOVdUV0QtMTE1eFNzdHd6ZzNfdE42cE5rdHViVmdkcEZFdXZ3MW1jLXBzRVBsM09mTnhEYmg2VE5pUnJ2WnZzV1RxbWdIcA?oc=5",
+    "score": 0,
+    "comments": 0,
+    "created": "2026-12-17T16:55:00+00:00",
+    "sentiment": -0.4588,
+    "weight": 1.0,
+    "method": "vader"
+   },
+   {
+    "source": "News",
+    "channel": "Google News",
+    "kind": "headline",
+    "title": "Onramp\u2019s 2026 \u2018The Repricing\u2019 Reveals What Drove Bitcoin Price Choppiness - Yahoo Finance",
+    "text": "Onramp\u2019s 2026 \u2018The Repricing\u2019 Reveals What Drove Bitcoin Price Choppiness Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVXRrV21wYW9tQ2REekV5aE91ZDBoX2lYSzFPelRWWTZwYlppUl9MVm9Wb3p2UWpmck8yOUJDZUQ0UVRfV3NKdFFNWmtYdm1QVklBQnpXSVpzenBZZmRUaXBHQ2VyT1J0dFNwcExZdGJvcjkwUV9YTzJJUzJzYVM0V2lULXNGV2JKb0E?oc=5",
+    "score": 0,
+    "comments": 0,
+    "created": "2026-12-17T16:40:47+00:00",
     "sentiment": 0.0,
     "weight": 1.0,
     "method": "vader"
@@ -1402,13 +1562,13 @@
     "source": "News",
     "channel": "Decrypt",
     "kind": "headline",
-    "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography\u2014Should Holders Be Worried?",
-    "text": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
-    "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+    "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+    "text": "Justin Drake said Binance was moving into \u201cbunker mode\u201d and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto wallets.",
+    "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
     "score": 0,
     "comments": 0,
-    "created": "2026-12-16T20:36:03+00:00",
-    "sentiment": -0.8834,
+    "created": "2026-12-17T16:26:58+00:00",
+    "sentiment": -0.7698,
     "weight": 1.0,
     "method": "vader"
    },
@@ -1416,13 +1576,13 @@
     "source": "News",
     "channel": "Google News",
     "kind": "headline",
-    "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography\u2014Should Holders Be Worried? - Decrypt",
-    "text": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography\u2014Should Holders Be Worried? Decrypt",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORm8yMEFmNm5aVlNleW1MVUdjZEFKTEI2c2hoLXVnMWtUYzNJMFptTlg3R09aUGJqOUIyYjd2ZU9nSDVONDZBTVoxUzVPcXpXMU1ETlFIWlh1V0cwSld5MGdQRThDaTFHdmhjUHFSUlpBYmtZWHFZai1iUnZ6Z3l2UE92UzlFMl9HdGtlMA?oc=5",
+    "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography - Decrypt",
+    "text": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography Decrypt",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1JnR0pDQUcwWWJnWFJSX05lMnZKOGJqWVNtdlVfVklISzNIbzlHSXZYYVhLVTRQN2IxMGpfZFRXanlXd1VjYi1ndk1MQkZKX0YyQy1hTXlOY0U2SWVHdnFDb2dWOFZvWEV5X1NYUl8yVmtaZ001anFXbnVfV1BXUER0MTRVQVJmZVRpWExIZC1yTkh1ZGFYQTRqUQ?oc=5",
     "score": 0,
     "comments": 0,
-    "created": "2026-12-16T20:36:03+00:00",
-    "sentiment": -0.8738,
+    "created": "2026-12-17T16:26:58+00:00",
+    "sentiment": -0.9512,
     "weight": 1.0,
     "method": "vader"
    },
@@ -1430,13 +1590,27 @@
     "source": "News",
     "channel": "Google News",
     "kind": "headline",
-    "title": "Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out - Bitcoin News",
-    "text": "Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out Bitcoin News",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFdLb3pCMEUwdGxrbzZaZ3E0cXpTSkxBZjNic0lXNWV1UGwyVjRBUmQtNnEzSXBQU0pKRU8yWENLODJNbTh1eTV1aEU5OFBGOHpjYy11ZlYtYlBGa0psZXdWeHlRMkJFQnRmVElGQTQ0eU9zRU9xNU9pR3cxLWdVelpJVXBGMk5pU0lWYTRnbVBfdUNnSDA5YXRqNDVMS3VzRGFqbFVHdVJLZw?oc=5",
+    "title": "CryptoQuant says Bitcoin demand is rising while price nears December lows - Cryptonews.net",
+    "text": "CryptoQuant says Bitcoin demand is rising while price nears December lows Cryptonews.net",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12TzU3ZmdDSVBTUVF6dmt0SXYwbVRSQTNDZTlhQjhnWndpc2JRelRmOV9WQkFPUzk4ZHQ4alhsNzdJcUpLYlk4Q1RhTEtqODVhTUVheDM0cC0?oc=5",
     "score": 0,
     "comments": 0,
-    "created": "2026-12-16T20:35:01+00:00",
-    "sentiment": -0.6369,
+    "created": "2026-12-17T16:23:27+00:00",
+    "sentiment": -0.5574,
+    "weight": 1.0,
+    "method": "vader"
+   },
+   {
+    "source": "News",
+    "channel": "The Block",
+    "kind": "headline",
+    "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+    "text": "Bitcoin rose 6.3% over the past 24 hours to climb back above $45,500, with at least $500 million in crypto derivative liquidations.",
+    "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+    "score": 0,
+    "comments": 0,
+    "created": "2026-12-17T16:20:22+00:00",
+    "sentiment": -0.34,
     "weight": 1.0,
     "method": "vader"
    },
@@ -1444,13 +1618,13 @@
     "source": "News",
     "channel": "Google News",
     "kind": "headline",
-    "title": "Bitcoin Group Sees No Practical Threat in AI Paper - The Defiant",
-    "text": "Bitcoin Group Sees No Practical Threat in AI Paper The Defiant",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLXRfbzhNdUdTZnRZYXJGMnVtaWF1ejBfZjZjbWtuM2JOVjZZcDZ6aDFaVk1tWkVseE13dGtUSXJWLThVUzBxYmhQbmI3NXVMUVJMdVZ1bEh5RzhWeEVPRF9YOEJIZnpTSDRBdHR6bG9nZThiV0FwZ05SZkladGtsV3p1cnlIZ0lxWUxTenkzMA?oc=5",
+    "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million - The Block",
+    "text": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million The Block",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQm1uSExZM09Rei1SbXpoOUpwSFM1NVd1VzZLUUFLZ1E5Zm1yMEdVYzBuNUduWGw1YjhiTTNURjJac21QU3dGZU1FazNaeUJpRWhIZmw3Q1ZZN3F6Ny02RWlxTW9nWVdEVnNrZ1d6NFlkQ093d1JnNm1tU1Jsd25sZUZsZmJxOHh4NGhHTzduMS1PdGNRbFU5U3dhdGNoOXU3Z29vSU5IRDAwbEJTNnJjdjhrcS15dzhRYi1Sdw?oc=5",
     "score": 0,
     "comments": 0,
-    "created": "2026-12-16T20:32:05+00:00",
-    "sentiment": -0.165,
+    "created": "2026-12-17T16:20:00+00:00",
+    "sentiment": -0.5574,
     "weight": 1.0,
     "method": "vader"
    },
@@ -1458,41 +1632,13 @@
     "source": "News",
     "channel": "Google News",
     "kind": "headline",
-    "title": "Bitcoin Logs Biggest Drop Among Top 10 Tokens This Month as Quantum-Computing Fears Resurface - bloomingbit",
-    "text": "Bitcoin Logs Biggest Drop Among Top 10 Tokens This Month as Quantum-Computing Fears Resurface bloomingbit",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wb2tzN1F3SS1Yal9xak15OTZUNkVtNXd2YXE5cDRxQXdyNG9PZ0ctN2t5cDJMdlJJMU9zVndvRjhsRXhHSEhFT2JmOFg5aUdOSWpnMA?oc=5",
+    "title": "Is Bitcoin\u2019s Elliptic Curve Really Exempt From the New Cryptography Threat? - Yahoo Finance",
+    "text": "Is Bitcoin\u2019s Elliptic Curve Really Exempt From the New Cryptography Threat? Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOEpadVBXZ0lfNFNNZHVmYjNZbEpKczVpcTVEVUVLTHZnaW9TbzNUMk9EYU9tbGdQZ3phVWx0M2hoQlNJV3o2N2xIb2ZtbDdDeVNDTV8yY0hRdkpQTVNOT25YQXRQVmZvalAwNW1BbWpEMFNKSGVXZC1YWkxIeHRpQXVNOEo3VVpvc3NZ?oc=5",
     "score": 0,
     "comments": 0,
-    "created": "2026-12-16T20:23:59+00:00",
-    "sentiment": -0.7351,
-    "weight": 1.0,
-    "method": "vader"
-   },
-   {
-    "source": "News",
-    "channel": "Bitcoin Magazine",
-    "kind": "headline",
-    "title": "Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC",
-    "text": "Bitcoin Magazine Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC Senate Democrats chose Sherrod Brown to lead the Agriculture Committee on Wednesday, handing the gavel over the CFTC to a former Banking chair whom crypto PACs spent about $64 million against in 2026. This post Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agric",
-    "url": "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown",
-    "score": 0,
-    "comments": 0,
-    "created": "2026-12-16T20:15:35+00:00",
-    "sentiment": -0.6486,
-    "weight": 1.0,
-    "method": "vader"
-   },
-   {
-    "source": "News",
-    "channel": "Bitcoin Magazine",
-    "kind": "headline",
-    "title": "Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave",
-    "text": "Bitcoin Magazine Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave Hackers using AI-powered tools targeted the Justice Department\u2019s emergency alert system for employees as part of a wave of attacks on government servers, and the department said it is assessing the impact of the Microsoft flaw the hackers exploited. This post Justice Department Emergency Alert System Hit ",
-    "url": "https://bitcoinmagazine.com/news/justice-department-emergency-alert-system",
-    "score": 0,
-    "comments": 0,
-    "created": "2026-12-16T20:03:36+00:00",
-    "sentiment": 0.7269,
+    "created": "2026-12-17T16:15:00+00:00",
+    "sentiment": -0.6979,
     "weight": 1.0,
     "method": "vader"
    },
@@ -1500,13 +1646,13 @@
     "source": "News",
     "channel": "Google News",
     "kind": "headline",
-    "title": "Anthony Scaramucci's Bitcoin Price Target for 2027 Is $75K - CoinMarketCap",
-    "text": "Anthony Scaramucci's Bitcoin Price Target for 2027 Is $75K CoinMarketCap",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYnhCdUF5ZlNrWktCZ1BWcUd4UXBzd0pTLWlnZi1ncktQWkV1R2NlSjJ1TjdrbXJVMzFCUTBDV2ZBTWlBQmVoMnA0VWRSUEtIUmkxZ1NFMVd1T1hHUGRrdnNIeDBKTUpsaXl0UUc3NzU4X2VUSjdUTWFmd29uT3NtT0ZIUU1NRkpt?oc=5",
+    "title": "Bitcoin back above 45K: relief bounce or reversal? for BINANCE:BTCUSDT by AlgoRover - TradingView",
+    "text": "Bitcoin back above 45K: relief bounce or reversal? for BINANCE:BTCUSDT by AlgoRover TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ0lYeTVJUlQ2dHBEdm5OSVVnWWdPaWRjTFM3ZlhKMENKVVZ5NHVVdXZtOG5qdU5lWlM2Q1ktY1RNdGtxZ2F2Q3hmZ013NlJEbGFaclU4TlVKb3dNeDBRNlNjWjZUYjQ4VXdsTTNWVFIwTGJ0TW9VZDlnVGNudGFEdk02cl9qcm9vOVQ0cHlpVE5ZOUhsYzdNS3g0RFdUQW9uUWc?oc=5",
     "score": 0,
     "comments": 0,
-    "created": "2026-12-16T20:00:00+00:00",
-    "sentiment": 0.0,
+    "created": "2026-12-17T16:06:32+00:00",
+    "sentiment": 0.7622,
     "weight": 1.0,
     "method": "vader"
    },
@@ -1514,195 +1660,13 @@
     "source": "News",
     "channel": "Google News",
     "kind": "headline",
-    "title": "Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps - Investor's Business Daily",
-    "text": "Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps Investor's Business Daily",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnp4cWd0WUpTQnVveHQ0NkhLWm5QcGwtYjlyVnF1am1DLWQxeTRNWFlUd3Q0WU1LbWFDWFBxNmdHeUN6Y2VobVlLYzEwWWV2VlBJWkExaHlDel9RcFZycEVza0VzRVJyN2dMbjB6LUlxZnFkeC0tRXloSXh5WjZYSk13MjNOSGxKd0J5LUwyV3Y3TGNBYlZJWkNkX0JwNHktX0RSWVhyU2lhd1pY?oc=5",
+    "title": "Why Is Bitcoin Going Up? Short Squeeze Lifts BTC 8% Off Low - CoinMarketCap",
+    "text": "Why Is Bitcoin Going Up? Short Squeeze Lifts BTC 8% Off Low CoinMarketCap",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR0ZhTEJoSk83RHo0eHNMakprUjdTYS1HdVlBUFREcmlTWVpjRFBXWTFzQ2syMmQ1eUFnTS1Lbi1KZDZZZ3dkazJQaDdxcTE1SXpXZFJ4MHRwMU52V0xhTXQxQmp5N1ZBQXlyMzlIVUxTbjl6dUVjV21LQlhsazhibWxlU1FoZw?oc=5",
     "score": 0,
     "comments": 0,
-    "created": "2026-12-16T19:59:00+00:00",
-    "sentiment": -0.4939,
-    "weight": 1.0,
-    "method": "vader"
-   },
-   {
-    "source": "News",
-    "channel": "CryptoSlate",
-    "kind": "headline",
-    "title": "Nearly $6.5 million in Bitcoin exposed by signing errors the network could not detect",
-    "text": "The 678 recovered keys accounted for nearly all of the roughly $6.6 million in crypto that researchers measured at their data cutoffs. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-    "url": "https://cryptoslate.com/nearly-6-5-million-in-bitcoin-exposed-by-signing-errors-the-network-could-not-detect/",
-    "score": 0,
-    "comments": 0,
-    "created": "2026-12-16T19:40:22+00:00",
-    "sentiment": -0.3818,
-    "weight": 1.0,
-    "method": "vader"
-   },
-   {
-    "source": "News",
-    "channel": "Google News",
-    "kind": "headline",
-    "title": "Nearly $6.5 million in Bitcoin exposed by signing errors the network could not detect - CryptoSlate",
-    "text": "Nearly $6.5 million in Bitcoin exposed by signing errors the network could not detect CryptoSlate",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOW1BSFRhRGhWZzdzWE05WWpsLUE0cll6X09KTEtFNU9yN3dKTlRfM09uRElQQ3pEWXlLWkt1VkpGNE9VRXZDN18zSi1QX3piQTVHTk5qNDM1QkxieDFxazQ2LTN5bTVQejdtVE5ZT1NKQkxoSEhTWlFqUHJYOEdYV3B0cDhtNjdOSFZxZ1luYW16Ym9KR0tSUWJZZ3hIcWhJTnhHenlXU0lZeEJYb1E?oc=5",
-    "score": 0,
-    "comments": 0,
-    "created": "2026-12-16T19:40:22+00:00",
-    "sentiment": -0.6597,
-    "weight": 1.0,
-    "method": "vader"
-   },
-   {
-    "source": "News",
-    "channel": "Google News",
-    "kind": "headline",
-    "title": "Cracking a Single Bitcoin Key Could Cost $520T Even if Security Is Weakened: Report - Bitcoin News",
-    "text": "Cracking a Single Bitcoin Key Could Cost $520T Even if Security Is Weakened: Report Bitcoin News",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnRLV1AxQ2lta0Q4ak1kQjAtcWxycjRsczBhQnZSaFlNZlRxZGdyR2V3dWdhODJJbWxiMzB6MW54MXhkVHhWLTNTWWhLckhLZmIzdVBvQnFIYjYxWlZ1S0tWYS1vMzZ5dlhYalBOZnNNWHV4bkJFQUlzWElWM0dqbHhhTnlRNzlaRENlbEhBNUxPM3NlMGVnUkhha1RXOWdsUVhjS0JR?oc=5",
-    "score": 0,
-    "comments": 0,
-    "created": "2026-12-16T19:35:36+00:00",
-    "sentiment": 0.0516,
-    "weight": 1.0,
-    "method": "vader"
-   },
-   {
-    "source": "News",
-    "channel": "Google News",
-    "kind": "headline",
-    "title": "Bitcoin Network Growth Is SPIKING As Prices Approach Recent Lows - Santiment",
-    "text": "Bitcoin Network Growth Is SPIKING As Prices Approach Recent Lows Santiment",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQVFYdDBMYVFCNHk4LVliTF9kakFpVHFiX01nQXpkZzdwYVMwd1ZhRGF3aXR4V0FCX2k3Q1p0OTVQS0RRV3ZuUzVhOTFRTnhxRHFTVU1LZi1CclRaUm9kOTE2SENhMFJhc0pGOFlsblBSa0x2czhua084WVNTMy1uZkczRVVVY1RJNU9WZ2x0S0F6YlpOVGg1cUZiSE43OGNwR2p6VFlaaHp4Zk1Pelg0?oc=5",
-    "score": 0,
-    "comments": 0,
-    "created": "2026-12-16T19:17:20+00:00",
-    "sentiment": 0.3818,
-    "weight": 1.0,
-    "method": "vader"
-   },
-   {
-    "source": "News",
-    "channel": "Google News",
-    "kind": "headline",
-    "title": "Gold vs. Bitcoin: Why Physical Assets Win on Security - ETF Database",
-    "text": "Gold vs. Bitcoin: Why Physical Assets Win on Security ETF Database",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQajlvNXJTUWJlcmhCR3lyc0NwOFF6X3NCRjhkRjZkVldYQUFDQnZ6SFE4UkFTUnpibzBJQUdQb2VoSFVQQ3JieTFpclJYbHBzZzhLdF9PdDdMOFhyVllvNm1abloyTnV1WEhtU3ZlcFI3U1dKel9fZmhMaGtnYmowdm9yaGpjZjJxNWpWV1pQd010dm5CLXk3a2J3?oc=5",
-    "score": 0,
-    "comments": 0,
-    "created": "2026-12-16T19:16:43+00:00",
-    "sentiment": 0.93,
-    "weight": 1.0,
-    "method": "vader"
-   },
-   {
-    "source": "News",
-    "channel": "Google News",
-    "kind": "headline",
-    "title": "Bitcoin adds 333,700 new addresses while price slips toward $42,800, Santiment data shows - TradingView",
-    "text": "Bitcoin adds 333,700 new addresses while price slips toward $42,800, Santiment data shows TradingView",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOczlwSWVodFFUbDdKY1FxUXBUMkpON18yd0c2QXlTOUVRcE00X3YzeE81RFl3UWg1eWhCR1dta1FGcWFzV2NUbkQ4ZU1pcERCeFZtQ3NUNlVreGc2a2tINmgzUkpDb1BzeVU5QVdRRXhvWFY3aS1PVnNzajgxRFlNQU9qNldhTUJuTWZidFY1RFZmY0NnMFo3SGM0WDdrMGREUFpON05ZRlVNdVMxWk96RnhTMEpuNnp6eDhtV19jdkxwTnNiMTBtaFVRLV9od00tOG1TT0dCSm9jeW9LVnpXaEpyRjZrWTQ?oc=5",
-    "score": 0,
-    "comments": 0,
-    "created": "2026-12-16T19:11:04+00:00",
-    "sentiment": -0.6124,
-    "weight": 1.0,
-    "method": "vader"
-   },
-   {
-    "source": "News",
-    "channel": "Google News",
-    "kind": "headline",
-    "title": "Bitcoin Price Forecast \u2014 BTC-USD ($43,956) $51,000 Upside Target on $777.8M ETF Outflows and Fed Hike Bets - TradingNEWS",
-    "text": "Bitcoin Price Forecast \u2014 BTC-USD ($43,956) $51,000 Upside Target on $777.8M ETF Outflows and Fed Hike Bets TradingNEWS",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTGQ2NGtkblJmSy01VkNfaFhOdlc1S1NKLW93RlpZRkVfRXU1cXJGeTlvTjltQmlHaDJKYmctZ1FYUWpPTnJUbnJ6bkpXejRSNXBJQ241T1ZFSnpZYVg3Y0JBNmdVSXhteXJBSjB4UDFVRXI5dXBzeFVDaUQ0OGdkUzZrdFZBSkh0N2hkaXlaV2J2T1h3LVFuT1ZYZllQWGRUZ0tnTEMzVEJ3X2t5ckJ0LS1SMF8?oc=5",
-    "score": 0,
-    "comments": 0,
-    "created": "2026-12-16T19:05:32+00:00",
-    "sentiment": -0.7906,
-    "weight": 1.0,
-    "method": "vader"
-   },
-   {
-    "source": "News",
-    "channel": "Google News",
-    "kind": "headline",
-    "title": "Bitcoin Falls 3.7% to $43,100 as Spot ETFs Log $250 Million in Outflows - Decrypt",
-    "text": "Bitcoin Falls 3.7% to $43,100 as Spot ETFs Log $250 Million in Outflows Decrypt",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa0luMGpxQ0JWQmliOEZSSkdBNFAtS0UxSUxuX29LTW9BaWxmWXRFZUZiLThPR0Q4Q0dHcGRsUnBLWHc0X0tLSHhTSmswbERVRU1YM2JSYVJiNUxrQXpURUhXeC0zQVliZHZyRFNhMlYzOENvMnlwNjNUdnJWUGVYaWFSWWZKXzA5bEdZQUpOZjN6Tlc2OFJreDJrOGZFbkRUanNYakY3MEFhNkpnazlVQXA1Mk00QQ?oc=5",
-    "score": 0,
-    "comments": 0,
-    "created": "2026-12-16T19:02:22+00:00",
-    "sentiment": -0.8481,
-    "weight": 1.0,
-    "method": "vader"
-   },
-   {
-    "source": "News",
-    "channel": "Google News",
-    "kind": "headline",
-    "title": "No V-Shaped Bitcoin Recovery Soon, VanEck's Sigel Cautions - Benzinga",
-    "text": "No V-Shaped Bitcoin Recovery Soon, VanEck's Sigel Cautions Benzinga",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVlU4SzBWWDNJYkg2c1hLQnAxbEYtamotUzdITUlrU1hfVjczYlprYl94TnYwT2JhQTlTTlVyQzhTWG1KVUxtbU40Ym51RzNlZnFTSmF5eWRnT2VpR0x2R2dUM0J2dHFpN2ZGUXV6Rm5reVhyS19sYkdXTXZxOVhOMEItZzJFTWN3VGlRMnNkVDkybHdDenlmbzhmMnR6NGp0bklHaFh3OWVVM25aWXd3TC1uRkpYalhEMFE?oc=5",
-    "score": 0,
-    "comments": 0,
-    "created": "2026-12-16T18:59:07+00:00",
-    "sentiment": -0.5267,
-    "weight": 1.0,
-    "method": "vader"
-   },
-   {
-    "source": "News",
-    "channel": "Google News",
-    "kind": "headline",
-    "title": "No V-Shaped Bitcoin Recovery Soon, VanEck's Sigel Cautions - TradingView",
-    "text": "No V-Shaped Bitcoin Recovery Soon, VanEck's Sigel Cautions TradingView",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVEsyaDNKd0JRajhZa0ltTkR6WmlUSU9Gand2Y0hta0Yza2E4LURIR2hOQ2ktb29BYnpCR0JRZjlCTXBRNklhSXdTUDRQUkhZVExmbV9JeFg4UEN0ZUpIREZlRDdNcGhtVEdFa0VvLVAxbDBEUlhFZkJzdUROWmNqNWlTUHlyRjV2QjZ5NVpzVzYydVljQmRtTnh0UVRpemY3VUltcFBydlY2WTQtdGVUY0tDVFRJWGM?oc=5",
-    "score": 0,
-    "comments": 0,
-    "created": "2026-12-16T18:59:07+00:00",
-    "sentiment": -0.5267,
-    "weight": 1.0,
-    "method": "vader"
-   },
-   {
-    "source": "News",
-    "channel": "Google News",
-    "kind": "headline",
-    "title": "Bitcoin technicals: Sellers break hourly support. Is $40,000 back in the cards? - investingLive",
-    "text": "Bitcoin technicals: Sellers break hourly support. Is $40,000 back in the cards? investingLive",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN1A5TFZCWG1CZ3daZ1BvWUZZaVNwR3JsN1N4blJTMGRsbVRGcS14dE5uT0FvMmd3M21FU1lLd3lhN1VxOXItblRWRnN1M2Zkd3d1ZHFNY2YxX3BmbU9uOUZKMHQzamdPVURiODZHREFxVzMxUUZvd21fWEN5SG5va2pZLUU5bnk1cG9XUTIyZTVNQ2c0cml0NHhaN3Faa1NnMFNjd1hkelc0dXRYcFVDeE9mZXpqUlR3?oc=5",
-    "score": 0,
-    "comments": 0,
-    "created": "2026-12-16T18:57:51+00:00",
-    "sentiment": 0.2406,
-    "weight": 1.0,
-    "method": "vader"
-   },
-   {
-    "source": "News",
-    "channel": "Google News",
-    "kind": "headline",
-    "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales - TradingView",
-    "text": "Gemini seeks $50M debt raise, flags potential Bitcoin sales TradingView",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYWxXU3ZIdnVNempneTBNQzNLRkpiVEFtTWJsZmVIN1pYN0prNEM4cnZkRUpJWl9CMHI3TDNfZ1FnbFBYeEZCS1FRSEJVemRNTkFqazY0N1BkeWp0Qy1iUTJGWWFEeUZNTXlvcy1TeTlwSmI0N1l4SzhkVlM3a1RyYWJTWHcyR0hldk1ZcFAyUkNDVW1mVjY2ODhoRDNnNFFOYnU0VzA3bnFqaUd6eU9KRXhENnhTT182TDZDWmVR?oc=5",
-    "score": 0,
-    "comments": 0,
-    "created": "2026-12-16T18:54:11+00:00",
-    "sentiment": -0.6124,
-    "weight": 1.0,
-    "method": "vader"
-   },
-   {
-    "source": "News",
-    "channel": "Google News",
-    "kind": "headline",
-    "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs - Cryptonews.net",
-    "text": "Bitcoin sinks below $43K as investors pull $780M from ETFs Cryptonews.net",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vV2VFa3YwV3VEYWw3amhGQU5COVFldkYtZVc0NkdDOVJlRkQ1bVlTNXd6SzZQZDRKeFZqdG1aUWoxNks0ZnRHX2xKTzNubWlOZ0hsN25OTXY?oc=5",
-    "score": 0,
-    "comments": 0,
-    "created": "2026-12-16T18:44:06+00:00",
-    "sentiment": -0.7184,
+    "created": "2026-12-17T16:02:21+00:00",
+    "sentiment": -0.2406,
     "weight": 1.0,
     "method": "vader"
    }
@@ -1710,123 +1674,124 @@
   "topics": [
    {
     "topic": "Price targets / levels",
-    "mentions": 21,
-    "avg_sentiment": -0.3336952380952381
+    "mentions": 22,
+    "avg_sentiment": -0.08355454545454545
+   },
+   {
+    "topic": "Leverage / liquidations",
+    "mentions": 9,
+    "avg_sentiment": -0.19468888888888888
    },
    {
     "topic": "ETFs / institutions",
-    "mentions": 17,
-    "avg_sentiment": -0.4732823529411765
-   },
-   {
-    "topic": "Fed / rates / macro",
-    "mentions": 14,
-    "avg_sentiment": -0.27712857142857145
+    "mentions": 9,
+    "avg_sentiment": -0.1251
    },
    {
     "topic": "Whales / treasuries",
     "mentions": 8,
-    "avg_sentiment": -0.1886625
+    "avg_sentiment": 0.189125
+   },
+   {
+    "topic": "Fed / rates / macro",
+    "mentions": 8,
+    "avg_sentiment": -0.3755375
+   },
+   {
+    "topic": "Mining / network",
+    "mentions": 4,
+    "avg_sentiment": 0.30955
    },
    {
     "topic": "Regulation / policy",
-    "mentions": 7,
-    "avg_sentiment": 0.26175714285714285
+    "mentions": 3,
+    "avg_sentiment": -0.07263333333333331
    },
    {
     "topic": "Security / hacks",
-    "mentions": 5,
-    "avg_sentiment": -0.004239999999999989
-   },
-   {
-    "topic": "Leverage / liquidations",
-    "mentions": 3,
-    "avg_sentiment": -0.2903
+    "mentions": 1,
+    "avg_sentiment": -0.7351
    }
   ],
   "trending_terms": [
    [
-    "nvda",
+    "spy",
+    5
+   ],
+   [
+    "mstr",
     4
    ],
    [
-    "eth",
+    "market",
+    4
+   ],
+   [
+    "bears",
+    4
+   ],
+   [
+    "hit",
     3
    ],
    [
-    "getting",
+    "range",
     3
    ],
    [
-    "never",
+    "mms",
     3
    ],
    [
-    "lose",
+    "coin",
     3
    ],
    [
-    "warren",
+    "rally",
     2
    ],
    [
-    "buffet",
+    "doesn",
     2
    ],
    [
-    "set",
+    "mean",
     2
    ],
    [
-    "numbers",
+    "bottom",
     2
    ],
    [
-    "trade",
+    "end",
     2
    ],
    [
-    "cash",
+    "liquidity",
     2
    ],
    [
-    "calls",
+    "mark",
     2
    ],
    [
-    "take",
+    "trump",
     2
    ],
    [
-    "nbis",
+    "convince",
     2
    ],
    [
-    "sell",
+    "pardon",
     2
    ],
    [
-    "buy",
+    "try",
     2
    ],
    [
-    "goal",
-    2
-   ],
-   [
-    "spy",
-    2
-   ],
-   [
-    "bmnr",
-    2
-   ],
-   [
-    "keel",
-    2
-   ],
-   [
-    "after",
+    "new",
     2
    ],
    [
@@ -1834,195 +1799,199 @@
     2
    ],
    [
-    "earlier",
+    "don",
     2
    ],
    [
-    "dinosaur",
-    1
+    "bear",
+    2
    ],
    [
-    "past",
-    1
+    "spx",
+    2
    ],
    [
-    "used",
-    1
+    "investors",
+    2
    ],
    [
-    "worthless",
-    1
+    "close",
+    2
    ],
    [
-    "hodlers",
-    1
+    "look",
+    2
    ],
    [
-    "come",
-    1
+    "banks",
+    2
    ],
    [
-    "terms",
-    1
+    "great",
+    2
+   ],
+   [
+    "eth",
+    2
    ]
   ],
   "llm_scored": 0
  },
  "orderbook": {
-  "mid": 43892.95,
+  "mid": 46244.75,
   "exchanges": {
    "Coinbase": {
-    "mid": 43886.854999999996,
-    "spread_bps": 0.0022785866068637793,
+    "mid": 46230.274999999994,
+    "spread_bps": 0.0021630846889916337,
     "bands": {
      "0.5": {
-      "bid_usd": 3734444.5594127444,
-      "ask_usd": 3296889.9782257006,
+      "bid_usd": 5887596.797627664,
+      "ask_usd": 6271259.798297912,
       "full": true
      },
      "1": {
-      "bid_usd": 8238184.005575045,
-      "ask_usd": 6609830.041058978,
+      "bid_usd": 12815870.182171484,
+      "ask_usd": 12247866.846511843,
       "full": true
      },
      "2": {
-      "bid_usd": 12452546.598394284,
-      "ask_usd": 8095006.293370421,
+      "bid_usd": 16964971.72117808,
+      "ask_usd": 15379339.882698571,
       "full": true
      },
      "5": {
-      "bid_usd": 34624680.987909004,
-      "ask_usd": 10688940.510299478,
+      "bid_usd": 20910709.04120546,
+      "ask_usd": 19454631.69723845,
       "full": true
      }
     }
    },
    "Kraken": {
-    "mid": 43892.95,
-    "spread_bps": 0.02278270200534364,
+    "mid": 46229.850000000006,
+    "spread_bps": 0.0216310457417761,
     "bands": {
      "0.5": {
-      "bid_usd": 7043962.928,
-      "ask_usd": 6143515.2976,
+      "bid_usd": 8469226.424,
+      "ask_usd": 9451976.248,
       "full": true
      },
      "1": {
-      "bid_usd": 10303107.4629,
-      "ask_usd": 9514326.3982,
+      "bid_usd": 11171306.0826,
+      "ask_usd": 12351796.1422,
       "full": true
      },
      "2": {
-      "bid_usd": 11786184.9562,
-      "ask_usd": 10839750.0187,
+      "bid_usd": 12992844.6193,
+      "ask_usd": 14666211.5083,
       "full": true
      },
      "5": {
-      "bid_usd": 18476072.7971,
-      "ask_usd": 14723750.4395,
+      "bid_usd": 17037817.8922,
+      "ask_usd": 19691325.055,
       "full": false
      }
     }
    },
    "Bitstamp": {
-    "mid": 43885.555,
-    "spread_bps": 0.002278654102645235,
+    "mid": 46231.225000000006,
+    "spread_bps": 0.0021630402400190057,
     "bands": {
      "0.5": {
-      "bid_usd": 2161777.321869492,
-      "ask_usd": 2821670.3436637167,
+      "bid_usd": 3183870.969114913,
+      "ask_usd": 2813905.5468283826,
       "full": true
      },
      "1": {
-      "bid_usd": 2330956.5378624625,
-      "ask_usd": 3631068.0768257244,
+      "bid_usd": 6356779.836767721,
+      "ask_usd": 3132655.761156101,
       "full": true
      },
      "2": {
-      "bid_usd": 2348490.09506107,
-      "ask_usd": 4032932.4829122094,
+      "bid_usd": 6424019.143336887,
+      "ask_usd": 3150017.1316179154,
       "full": true
      },
      "5": {
-      "bid_usd": 3271846.9724563123,
-      "ask_usd": 4463596.881403977,
+      "bid_usd": 6561222.137294235,
+      "ask_usd": 3258164.5663673817,
       "full": true
      }
     }
    },
    "Binance": {
-    "mid": 43961.755000000005,
-    "spread_bps": 0.0022747044566435682,
+    "mid": 46299.994999999995,
+    "spread_bps": 0.002159827447505614,
     "bands": {
      "0.5": {
-      "bid_usd": 10222449.5507012,
-      "ask_usd": 11712065.6212552,
+      "bid_usd": 13679370.7519561,
+      "ask_usd": 9881709.621862,
       "full": true
      },
      "1": {
-      "bid_usd": 11320426.5135372,
-      "ask_usd": 16907632.2972274,
+      "bid_usd": 16354970.1196083,
+      "ask_usd": 12691982.6309354,
       "full": true
      },
      "2": {
-      "bid_usd": 12475860.1273403,
-      "ask_usd": 19934366.810867,
+      "bid_usd": 19220052.2826161,
+      "ask_usd": 17726808.2854133,
       "full": true
      },
      "5": {
-      "bid_usd": 25056712.3686653,
-      "ask_usd": 34121943.2072473,
+      "bid_usd": 28038493.2510225,
+      "ask_usd": 23671712.6310167,
       "full": false
      }
     }
    },
    "OKX": {
-    "mid": 43961.45,
-    "spread_bps": 0.022747202378116466,
+    "mid": 46299.75,
+    "spread_bps": 0.021598388761455683,
     "bands": {
      "0.5": {
-      "bid_usd": 5307621.71843917,
-      "ask_usd": 3265789.677503155,
+      "bid_usd": 3889616.367539452,
+      "ask_usd": 3400641.8325438257,
       "full": false
      },
      "1": {
-      "bid_usd": 5307621.71843917,
-      "ask_usd": 3265789.677503155,
+      "bid_usd": 3889616.367539452,
+      "ask_usd": 3400641.8325438257,
       "full": false
      },
      "2": {
-      "bid_usd": 5307621.71843917,
-      "ask_usd": 3265789.677503155,
+      "bid_usd": 3889616.367539452,
+      "ask_usd": 3400641.8325438257,
       "full": false
      },
      "5": {
-      "bid_usd": 5307621.71843917,
-      "ask_usd": 3265789.677503155,
+      "bid_usd": 3889616.367539452,
+      "ask_usd": 3400641.8325438257,
       "full": false
      }
     }
    },
    "Gemini": {
-    "mid": 43890.2,
-    "spread_bps": 14.536274612554886,
+    "mid": 46244.75,
+    "spread_bps": 1.7169516539720353,
     "bands": {
      "0.5": {
-      "bid_usd": 993186.1667792608,
-      "ask_usd": 1054640.3702842812,
+      "bid_usd": 1272654.482889292,
+      "ask_usd": 1246481.2117528955,
       "full": true
      },
      "1": {
-      "bid_usd": 2149130.758216482,
-      "ask_usd": 2842015.3181239017,
+      "bid_usd": 3073862.275514059,
+      "ask_usd": 1342952.5526005148,
       "full": true
      },
      "2": {
-      "bid_usd": 2356834.0138114844,
-      "ask_usd": 3002772.6530795493,
+      "bid_usd": 3312114.3009995986,
+      "ask_usd": 1517644.1471829899,
       "full": true
      },
      "5": {
-      "bid_usd": 2766018.4712366876,
-      "ask_usd": 3321342.5211345414,
+      "bid_usd": 3649862.895415596,
+      "ask_usd": 1814768.167528692,
       "full": true
      }
     }
@@ -2030,31 +1999,31 @@
   },
   "aggregate": {
    "0.5": {
-    "bid_usd": 29463442.245201867,
-    "ask_usd": 28294571.288532056,
-    "imbalance": 0.020237381536453377
+    "bid_usd": 36382335.793127425,
+    "ask_usd": 33065974.259285014,
+    "imbalance": 0.04775294793119606
    },
    "1": {
-    "bid_usd": 39649426.99653036,
-    "ask_usd": 42770661.80893915,
-    "imbalance": -0.03786983073720809
+    "bid_usd": 53662404.86420102,
+    "ask_usd": 45167895.76594769,
+    "imbalance": 0.08595045288835264
    },
    "2": {
-    "bid_usd": 46727537.50924631,
-    "ask_usd": 49170617.93643233,
-    "imbalance": -0.025475781216354035
+    "bid_usd": 62803618.43497012,
+    "ask_usd": 55840662.78775661,
+    "imbalance": 0.05868766345461017
    },
    "5": {
-    "bid_usd": 89502953.31580648,
-    "ask_usd": 70585363.23708846,
-    "imbalance": 0.11816971085749059
+    "bid_usd": 80087721.58467723,
+    "ask_usd": 71291243.94969505,
+    "imbalance": 0.05810898234064657
    }
   },
   "bid_walls": [
    {
-    "price": 43875.0,
-    "usd": 26792770.965911288,
-    "btc": 610.9612596999983,
+    "price": 46125.0,
+    "usd": 32919665.65475592,
+    "btc": 713.3049819599988,
     "exchanges": [
      "Binance",
      "Bitstamp",
@@ -2063,12 +2032,12 @@
      "Kraken",
      "OKX"
     ],
-    "dist_pct": -0.04089495010017874
+    "dist_pct": -0.2589483130517545
    },
    {
-    "price": 42125.0,
-    "usd": 18782503.716802366,
-    "btc": 446.6883741699993,
+    "price": 45875.0,
+    "usd": 16637982.201046519,
+    "btc": 362.6835836500006,
     "exchanges": [
      "Binance",
      "Bitstamp",
@@ -2076,12 +2045,12 @@
      "Gemini",
      "Kraken"
     ],
-    "dist_pct": -4.027867801093333
+    "dist_pct": -0.7995502192140735
    },
    {
-    "price": 42375.0,
-    "usd": 11137986.46636693,
-    "btc": 263.2704837800005,
+    "price": 45125.0,
+    "usd": 6956368.1489804,
+    "btc": 154.2343270599998,
     "exchanges": [
      "Binance",
      "Bitstamp",
@@ -2089,12 +2058,12 @@
      "Gemini",
      "Kraken"
     ],
-    "dist_pct": -3.4583002509514515
+    "dist_pct": -2.421355937701042
    },
    {
-    "price": 43625.0,
-    "usd": 9567077.036509827,
-    "btc": 219.36180359000122,
+    "price": 45625.0,
+    "usd": 6347616.4607321955,
+    "btc": 139.07532381999982,
     "exchanges": [
      "Binance",
      "Bitstamp",
@@ -2102,12 +2071,12 @@
      "Gemini",
      "Kraken"
     ],
-    "dist_pct": -0.6104625002420594
+    "dist_pct": -1.3401521253763926
    },
    {
-    "price": 42625.0,
-    "usd": 8993494.979226854,
-    "btc": 211.0312821200004,
+    "price": 44875.0,
+    "usd": 6265193.064179968,
+    "btc": 139.83253935000013,
     "exchanges": [
      "Binance",
      "Bitstamp",
@@ -2115,23 +2084,22 @@
      "Gemini",
      "Kraken"
     ],
-    "dist_pct": -2.888732700809582
+    "dist_pct": -2.961957843863361
    },
    {
-    "price": 41625.0,
-    "usd": 8724322.921884183,
-    "btc": 209.98670934000003,
+    "price": 46375.0,
+    "usd": 4571931.821052154,
+    "btc": 98.79664271000001,
     "exchanges": [
-     "Bitstamp",
-     "Coinbase",
-     "Gemini"
+     "Binance",
+     "OKX"
     ],
-    "dist_pct": -5.167002901377094
+    "dist_pct": 0.2816535931105646
    },
    {
-    "price": 43375.0,
-    "usd": 8054892.991641147,
-    "btc": 185.69251891000073,
+    "price": 45375.0,
+    "usd": 2879377.321429415,
+    "btc": 63.39113454000007,
     "exchanges": [
      "Binance",
      "Bitstamp",
@@ -2139,27 +2107,26 @@
      "Gemini",
      "Kraken"
     ],
-    "dist_pct": -1.18003005038394
+    "dist_pct": -1.8807540315387117
    },
    {
-    "price": 43125.0,
-    "usd": 3671755.494296803,
-    "btc": 85.18813480999984,
+    "price": 44125.0,
+    "usd": 1120718.3668010116,
+    "btc": 25.411322450000014,
     "exchanges": [
-     "Binance",
      "Bitstamp",
      "Coinbase",
      "Gemini",
      "Kraken"
     ],
-    "dist_pct": -1.7495976005258207
+    "dist_pct": -4.583763562350319
    }
   ],
   "ask_walls": [
    {
-    "price": 44125.0,
-    "usd": 24633628.251603123,
-    "btc": 558.6560720100002,
+    "price": 46375.0,
+    "usd": 31691638.836954325,
+    "btc": 683.6421796200019,
     "exchanges": [
      "Binance",
      "Bitstamp",
@@ -2168,26 +2135,12 @@
      "Kraken",
      "OKX"
     ],
-    "dist_pct": 0.5286726000417019
+    "dist_pct": 0.2816535931105646
    },
    {
-    "price": 43875.0,
-    "usd": 12870473.583451698,
-    "btc": 292.8198039900004,
-    "exchanges": [
-     "Binance",
-     "Bitstamp",
-     "Coinbase",
-     "Gemini",
-     "Kraken",
-     "OKX"
-    ],
-    "dist_pct": -0.04089495010017874
-   },
-   {
-    "price": 45375.0,
-    "usd": 10491318.377709894,
-    "btc": 231.65501411000074,
+    "price": 46625.0,
+    "usd": 11306453.494435936,
+    "btc": 242.61208950000096,
     "exchanges": [
      "Binance",
      "Bitstamp",
@@ -2195,12 +2148,12 @@
      "Gemini",
      "Kraken"
     ],
-    "dist_pct": 3.376510350751105
+    "dist_pct": 0.8222554992728837
    },
    {
-    "price": 44375.0,
-    "usd": 8471855.135679988,
-    "btc": 191.09858308000085,
+    "price": 46875.0,
+    "usd": 6832142.06513843,
+    "btc": 145.83807151000028,
     "exchanges": [
      "Binance",
      "Bitstamp",
@@ -2208,12 +2161,12 @@
      "Gemini",
      "Kraken"
     ],
-    "dist_pct": 1.0982401501835826
+    "dist_pct": 1.3628574054352027
    },
    {
-    "price": 44875.0,
-    "usd": 4621119.713478522,
-    "btc": 102.82320270999978,
+    "price": 47375.0,
+    "usd": 5170295.139123152,
+    "btc": 109.01208869999988,
     "exchanges": [
      "Binance",
      "Bitstamp",
@@ -2221,12 +2174,12 @@
      "Gemini",
      "Kraken"
     ],
-    "dist_pct": 2.237375250467344
+    "dist_pct": 2.444061217759863
    },
    {
-    "price": 45125.0,
-    "usd": 3361275.5676898975,
-    "btc": 74.58470855000002,
+    "price": 47625.0,
+    "usd": 4642756.937261986,
+    "btc": 97.60527938000001,
     "exchanges": [
      "Binance",
      "Bitstamp",
@@ -2234,12 +2187,12 @@
      "Gemini",
      "Kraken"
     ],
-    "dist_pct": 2.8069428006092245
+    "dist_pct": 2.984663123922182
    },
    {
-    "price": 44625.0,
-    "usd": 3045704.451763091,
-    "btc": 68.35071662999984,
+    "price": 47125.0,
+    "usd": 4468854.198781411,
+    "btc": 94.91452281999992,
     "exchanges": [
      "Binance",
      "Bitstamp",
@@ -2247,182 +2200,161 @@
      "Gemini",
      "Kraken"
     ],
-    "dist_pct": 1.6678077003254632
+    "dist_pct": 1.9034593115975218
    },
    {
-    "price": 45625.0,
-    "usd": 1315294.7704305183,
-    "btc": 28.877553759999962,
+    "price": 46125.0,
+    "usd": 2723974.4756300994,
+    "btc": 58.906817479999994,
     "exchanges": [
-     "Binance",
      "Bitstamp",
      "Coinbase",
      "Gemini",
      "Kraken"
     ],
-    "dist_pct": 3.946077900892986
+    "dist_pct": -0.2589483130517545
+   },
+   {
+    "price": 47875.0,
+    "usd": 1554955.3921722802,
+    "btc": 32.4677256,
+    "exchanges": [
+     "Bitstamp",
+     "Coinbase",
+     "Gemini",
+     "Kraken"
+    ],
+    "dist_pct": 3.525265030084501
    }
   ],
   "large_orders": [
    {
-    "exchange": "Coinbase",
-    "side": "bid",
-    "price": 42000.0,
-    "btc": 290.9092163,
-    "usd": 12218187.084600002,
-    "dist_pct": -4.3126515761642725
-   },
-   {
-    "exchange": "Coinbase",
-    "side": "bid",
-    "price": 41550.0,
-    "btc": 120.24255243,
-    "usd": 4996078.0534665,
-    "dist_pct": -5.33787316641966
-   },
-   {
     "exchange": "Binance",
-    "side": "ask",
-    "price": 45299.0,
+    "side": "bid",
+    "price": 44788.0,
     "btc": 100.0,
-    "usd": 4529900.0,
-    "dist_pct": 3.2033618155079546
+    "usd": 4478800.0,
+    "dist_pct": -3.1500873072078495
    },
    {
     "exchange": "Binance",
     "side": "ask",
-    "price": 45266.0,
-    "btc": 100.00315,
-    "usd": 4526742.587900001,
-    "dist_pct": 3.1281788988892334
-   },
-   {
-    "exchange": "Binance",
-    "side": "bid",
-    "price": 42500.0,
-    "btc": 58.63231,
-    "usd": 2491873.175,
-    "dist_pct": -3.1735164758805112
+    "price": 47600.0,
+    "btc": 56.40174,
+    "usd": 2684722.824,
+    "dist_pct": 2.930602933305937
    },
    {
     "exchange": "Coinbase",
     "side": "bid",
-    "price": 42250.0,
-    "btc": 58.93511313,
-    "usd": 2490008.5297425,
-    "dist_pct": -3.743084026022392
+    "price": 45826.96,
+    "btc": 48.264887,
+    "usd": 2211833.04595352,
+    "dist_pct": -0.9034322815022255
    },
    {
     "exchange": "Coinbase",
     "side": "bid",
-    "price": 43459.29,
-    "btc": 51.890581,
-    "usd": 2255127.80794749,
-    "dist_pct": -0.9879946551781038
+    "price": 45826.97,
+    "btc": 48.26487646,
+    "usd": 2211833.0455861264,
+    "dist_pct": -0.9034106574259737
    },
    {
     "exchange": "Coinbase",
     "side": "ask",
-    "price": 44254.37,
-    "btc": 49.546816,
-    "usd": 2192663.12758592,
-    "dist_pct": 0.8234124158891243
+    "price": 46631.38,
+    "btc": 45.629515,
+    "usd": 2127767.2531807,
+    "dist_pct": 0.8360516599181578
    },
    {
     "exchange": "Coinbase",
-    "side": "bid",
-    "price": 41500.0,
-    "btc": 51.89650121,
-    "usd": 2153704.800215,
-    "dist_pct": -5.451786676448034
-   },
-   {
-    "exchange": "Binance",
-    "side": "bid",
-    "price": 42260.0,
-    "btc": 35.08692,
-    "usd": 1482773.2392,
-    "dist_pct": -3.720301324016717
+    "side": "ask",
+    "price": 46631.37,
+    "btc": 45.62952478,
+    "usd": 2127767.2529403483,
+    "dist_pct": 0.836030035841917
    },
    {
     "exchange": "Kraken",
     "side": "ask",
-    "price": 44999.7,
+    "price": 47499.1,
     "btc": 32.0,
-    "usd": 1439990.4,
-    "dist_pct": 2.5214755444781023
+    "usd": 1519971.2,
+    "dist_pct": 2.7124160039788237
    },
    {
     "exchange": "Kraken",
     "side": "bid",
-    "price": 42737.2,
+    "price": 45115.4,
     "btc": 32.0,
-    "usd": 1367590.4,
-    "dist_pct": -2.633110784305903
-   },
-   {
-    "exchange": "Kraken",
-    "side": "bid",
-    "price": 43500.0,
-    "btc": 30.16,
-    "usd": 1311960.0,
-    "dist_pct": -0.8952462753129997
+    "usd": 1443692.8,
+    "dist_pct": -2.442115050897664
    },
    {
     "exchange": "Binance",
     "side": "ask",
-    "price": 45000.0,
-    "btc": 27.58058,
-    "usd": 1241126.1,
-    "dist_pct": 2.522159025538273
+    "price": 46820.0,
+    "btc": 26.13936,
+    "usd": 1223844.8352,
+    "dist_pct": 1.2439249860795032
+   },
+   {
+    "exchange": "Kraken",
+    "side": "bid",
+    "price": 45115.3,
+    "btc": 26.513,
+    "usd": 1196141.9489000002,
+    "dist_pct": -2.442331291660127
    },
    {
     "exchange": "Kraken",
     "side": "ask",
-    "price": 44999.8,
-    "btc": 25.782,
-    "usd": 1160184.8436,
-    "dist_pct": 2.521703371498174
-   },
-   {
-    "exchange": "Kraken",
-    "side": "bid",
-    "price": 42737.1,
-    "btc": 27.147,
-    "usd": 1160184.0536999998,
-    "dist_pct": -2.633338611325964
-   },
-   {
-    "exchange": "Binance",
-    "side": "bid",
-    "price": 42300.0,
-    "btc": 26.71772,
-    "usd": 1130159.556,
-    "dist_pct": -3.629170515994018
+    "price": 47499.2,
+    "btc": 25.182,
+    "usd": 1196124.8543999998,
+    "dist_pct": 2.7126322447412976
    },
    {
     "exchange": "Gemini",
+    "side": "bid",
+    "price": 45811.51,
+    "btc": 25.033837,
+    "usd": 1146837.87406387,
+    "dist_pct": -0.9368414793030522
+   },
+   {
+    "exchange": "Coinbase",
     "side": "ask",
-    "price": 44289.46,
-    "btc": 24.425567,
-    "usd": 1081795.17262382,
-    "dist_pct": 0.9033569172270273
+    "price": 48000.0,
+    "btc": 21.23676624,
+    "usd": 1019364.7795200001,
+    "dist_pct": 3.7955659831656607
+   },
+   {
+    "exchange": "Coinbase",
+    "side": "ask",
+    "price": 48457.0,
+    "btc": 20.15557627,
+    "usd": 976678.75931539,
+    "dist_pct": 4.7837862676303855
+   },
+   {
+    "exchange": "OKX",
+    "side": "ask",
+    "price": 46406.3,
+    "btc": 20.38163486,
+    "usd": 945836.2618036179,
+    "dist_pct": 0.34933695176209145
    },
    {
     "exchange": "Binance",
     "side": "bid",
-    "price": 42313.0,
-    "btc": 25.34747,
-    "usd": 1072527.49811,
-    "dist_pct": -3.5995530033866463
-   },
-   {
-    "exchange": "Binance",
-    "side": "bid",
-    "price": 42222.22,
-    "btc": 24.24311,
-    "usd": 1023597.9239042001,
-    "dist_pct": -3.8063743721941545
+    "price": 45000.0,
+    "btc": 20.04748,
+    "usd": 902136.6,
+    "dist_pct": -2.6916568907822014
    }
   ],
   "venue_status": {
@@ -2436,15 +2368,15 @@
   "bucket_usd": 250
  },
  "flow": {
-  "taker_buy_btc_24h": 17969.5347,
-  "taker_sell_btc_24h": 16996.84625,
+  "taker_buy_btc_24h": 17579.66772,
+  "taker_sell_btc_24h": 12996.334639999997,
   "taker_source": "Binance spot, last 24h",
   "venue_status": {
-   "Coinbase": "ok (1000 trades / 0 min)",
-   "Kraken": "ok (1000 trades / 8 min)",
-   "Binance": "ok (1000 trades / 0 min)"
+   "Coinbase": "ok (1000 trades / 1 min)",
+   "Kraken": "ok (1000 trades / 9 min)",
+   "Binance": "ok (1000 trades / 1 min)"
   },
-  "taker_imbalance": 0.027817818818335602,
+  "taker_imbalance": 0.14989968361580164,
   "large_trades": [],
   "large_buy_usd": 0,
   "large_sell_usd": 0,
@@ -2459,39 +2391,39 @@
    },
    {
     "venue": "Deribit",
-    "rate_8h": -6.73e-05,
-    "annualized": -0.0736935
+    "rate_8h": 6.59e-06,
+    "annualized": 0.00721605
    },
    {
     "venue": "OKX",
-    "rate_8h": 9.58933783231e-05,
-    "annualized": 0.10500324926379451
+    "rate_8h": 5.28648668151e-05,
+    "annualized": 0.0578870291625345
    }
   ],
-  "funding_avg_8h": 6.83990624173399e-05,
-  "funding_avg_annualized": 0.0748969733469872,
+  "funding_avg_8h": 6.8518588771218e-05,
+  "funding_avg_annualized": 0.07502785470448371,
   "open_interest": [
    {
     "venue": "Hyperliquid",
-    "btc": 49473.70848,
-    "usd": 2174221066.57056
+    "btc": 47755.47914,
+    "usd": 2209598264.32866
    },
    {
     "venue": "Deribit",
-    "usd": 792197780.0,
-    "btc": 18047.29580265926
+    "usd": 755760210.0,
+    "btc": 16339.249254339275
    },
    {
     "venue": "OKX",
-    "btc": 32225.95050000011,
-    "usd": 1410948790.741505
+    "btc": 31463.7710000001,
+    "usd": 1453846466.5970047
    }
   ],
-  "oi_total_usd": 4377367637.312065,
+  "oi_total_usd": 4419204940.925665,
   "oi_change_24h_pct": null,
-  "long_short_ratio": 3.02,
+  "long_short_ratio": 2.34,
   "long_short_source": "OKX accounts (1D)",
-  "put_call_oi": 0.81363976787844,
+  "put_call_oi": 0.8031846382149435,
   "venue_status": {
    "Hyperliquid": "ok",
    "Deribit": "ok",
@@ -2502,26 +2434,22 @@
  },
  "onchain": {
   "fees": {
-   "fastestFee": 4,
+   "fastestFee": 3,
    "halfHourFee": 3,
    "hourFee": 1,
    "economyFee": 1,
    "minimumFee": 1
   },
-  "mempool_tx": 97127,
-  "mempool_vsize_mb": 38.751217,
-  "block_height": 980457,
-  "difficulty_change_pct": 3.3858094638945513,
-  "retarget_progress_pct": 33.779761904761905,
-  "remaining_blocks": 1335,
-  "next_retarget": "2026-12-25",
-  "hashrate_eh": 967.6736443071172,
-  "hashrate_change_30d_pct": -20.683701237657313,
+  "mempool_tx": 114071,
+  "mempool_vsize_mb": 39.729249,
+  "block_height": 980572,
+  "difficulty_change_pct": 1.6428217679729462,
+  "retarget_progress_pct": 39.48412698412698,
+  "remaining_blocks": 1220,
+  "next_retarget": "2026-12-26",
+  "hashrate_eh": 962.380014326834,
+  "hashrate_change_30d_pct": -13.553606427397924,
   "hashrate_history": [
-   {
-    "date": "2026-09-17",
-    "eh": 873.9874431305159
-   },
    {
     "date": "2026-09-18",
     "eh": 895.6402938014846
@@ -2881,17 +2809,17 @@
    {
     "date": "2026-12-16",
     "eh": 910.1318936523313
+   },
+   {
+    "date": "2026-12-17",
+    "eh": 952.902472539687
    }
   ]
  },
  "fear_greed": {
-  "value": 6,
+  "value": 8,
   "label": "Extreme Fear",
   "history": [
-   {
-    "date": "2026-08-19",
-    "value": 46
-   },
    {
     "date": "2026-08-20",
     "value": 62
@@ -3367,16 +3295,16 @@
    {
     "date": "2026-12-16",
     "value": 6
+   },
+   {
+    "date": "2026-12-17",
+    "value": 8
    }
   ],
-  "avg_7d": 5.857142857142857
+  "avg_7d": 6.285714285714286
  },
  "attention": {
   "history": [
-   {
-    "date": "2026-09-16",
-    "views": 2675
-   },
    {
     "date": "2026-09-17",
     "views": 2635
@@ -3736,73 +3664,73 @@
    {
     "date": "2026-12-15",
     "views": 4055
+   },
+   {
+    "date": "2026-12-16",
+    "views": 3401
    }
   ],
-  "latest": 4055,
-  "avg_7d": 3979.285714285714,
-  "avg_90d": 3671.043956043956,
-  "ratio_7d_vs_90d": 1.083965695298819
+  "latest": 3401,
+  "avg_7d": 3804.5714285714284,
+  "avg_90d": 3679.021978021978,
+  "ratio_7d_vs_90d": 1.034125768016464
  },
  "macro": {
   "assets": [
    {
     "name": "S&P 500",
     "symbol": "^GSPC",
-    "price": 6974.080078125,
-    "change_1d_pct": 1.1695159998657,
-    "change_5d_pct": -3.91274475131298
+    "price": 7175.39013671875,
+    "change_1d_pct": 2.88654641671211,
+    "change_5d_pct": 1.8281279503858716
    },
    {
     "name": "Nasdaq",
     "symbol": "^IXIC",
-    "price": 23448.498046875,
-    "change_1d_pct": 1.4804033509341785,
-    "change_5d_pct": -2.555263601957425
+    "price": 24334.2578125,
+    "change_1d_pct": 3.77746044523104,
+    "change_5d_pct": 4.285177877092683
    },
    {
     "name": "US Dollar (DXY)",
     "symbol": "DX-Y.NYB",
-    "price": 106.58300018310547,
-    "change_1d_pct": 0.8163062357526174,
-    "change_5d_pct": 1.847108102285655
+    "price": 106.16200256347656,
+    "change_1d_pct": -0.4295630944542883,
+    "change_5d_pct": 0.46560462104354716
    },
    {
     "name": "Gold",
     "symbol": "GC=F",
-    "price": 3675.10009765625,
-    "change_1d_pct": -1.6853481275019955,
-    "change_5d_pct": -3.332630584055285
+    "price": 3726.60009765625,
+    "change_1d_pct": 2.4128846776398483,
+    "change_5d_pct": -0.5125727727480212
    },
    {
     "name": "US 10y yield",
     "symbol": "^TNX",
-    "price": 4.894999980926514,
-    "change_1d_pct": 1.157258798403915,
-    "change_5d_pct": -0.8507153861555317
+    "price": 4.979000091552734,
+    "change_1d_pct": 1.7160390388872182,
+    "change_5d_pct": 1.0144084345906856
    },
    {
     "name": "IBIT (BlackRock BTC ETF)",
     "symbol": "IBIT",
-    "price": 24.760000228881836,
-    "change_1d_pct": -3.5449935516458697,
-    "change_5d_pct": -12.724710974837993,
-    "volume_vs_20d": 0.7620643510755594
+    "price": 26.1648006439209,
+    "change_1d_pct": 5.67366882897038,
+    "change_5d_pct": -2.205937340155728,
+    "volume_vs_20d": 0.4841384343941477
    },
    {
     "name": "MSTR (Strategy)",
     "symbol": "MSTR",
-    "price": 53.630001068115234,
-    "change_1d_pct": -5.514442117646312,
-    "change_5d_pct": -23.495003943667857
+    "price": 58.599998474121094,
+    "change_1d_pct": 9.267196171958837,
+    "change_5d_pct": -8.907202228878985
    }
   ]
  },
  "etf": {
   "history": [
-   {
-    "date": "2026-11-27",
-    "net_musd": -389.0
-   },
    {
     "date": "2026-11-30",
     "net_musd": -423.5
@@ -3845,7 +3773,7 @@
    },
    {
     "date": "2026-12-14",
-    "net_musd": -289.0
+    "net_musd": -293.2
    },
    {
     "date": "2026-12-15",
@@ -3853,27 +3781,31 @@
    },
    {
     "date": "2026-12-16",
+    "net_musd": -281.6
+   },
+   {
+    "date": "2026-12-17",
     "net_musd": 0.0
    }
   ],
   "latest": {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "net_musd": 0.0
   },
-  "sum_5d_musd": -777.8,
-  "sum_20d_musd": -2156.5
+  "sum_5d_musd": -1022.8,
+  "sum_20d_musd": -2053.3
  },
- "stocktwits_ratio": 0.7,
+ "stocktwits_ratio": 1.0,
  "reddit_mode": null,
  "status": {
   "Prices & history": {
    "ok": true,
-   "secs": 2.4,
+   "secs": 2.5,
    "detail": null
   },
   "Order books / walls": {
    "ok": true,
-   "secs": 2.2,
+   "secs": 2.0,
    "detail": {
     "Coinbase": "ok",
     "Kraken": "ok",
@@ -3885,16 +3817,16 @@
   },
   "Taker flow & whale trades": {
    "ok": true,
-   "secs": 1.4,
+   "secs": 1.3,
    "detail": {
-    "Coinbase": "ok (1000 trades / 0 min)",
-    "Kraken": "ok (1000 trades / 8 min)",
-    "Binance": "ok (1000 trades / 0 min)"
+    "Coinbase": "ok (1000 trades / 1 min)",
+    "Kraken": "ok (1000 trades / 9 min)",
+    "Binance": "ok (1000 trades / 1 min)"
    }
   },
   "Derivatives (funding/OI/options)": {
    "ok": true,
-   "secs": 4.7,
+   "secs": 4.2,
    "detail": {
     "Hyperliquid": "ok",
     "Deribit": "ok",
@@ -3910,32 +3842,32 @@
   },
   "Fear & Greed index": {
    "ok": true,
-   "secs": 0.1,
+   "secs": 0.3,
    "detail": null
   },
   "Wikipedia attention": {
    "ok": true,
-   "secs": 0.1,
+   "secs": 0.2,
    "detail": null
   },
   "Macro (Yahoo Finance)": {
    "ok": true,
-   "secs": 1.4,
+   "secs": 1.8,
    "detail": null
   },
   "Spot-ETF flows (Farside)": {
    "ok": true,
-   "secs": 0.8,
+   "secs": 1.1,
    "detail": null
   },
   "Reddit": {
    "ok": false,
-   "secs": 4.8,
+   "secs": 4.9,
    "detail": "no Reddit data (anonymous): {'Bitcoin': 'failed (GET https://www.reddit.com/r/Bitcoin/hot.json failed: 403 Client Error: Blocked )', 'BitcoinMarkets': 'failed (GET https://www.reddit.com/r/BitcoinMarkets/hot.json failed: 403 Client Error: B)', 'CryptoCurrency': 'failed (GET https://www.reddit.com/r/"
   },
   "BitcoinTalk": {
    "ok": false,
-   "secs": 2.4,
+   "secs": 2.5,
    "detail": "no BitcoinTalk data: {'Bitcoin Discussion': 'failed (GET https://bitcointalk.org/index.php?board=1.0 failed: 403 Client Error: Forbid)', 'Speculation': 'failed (GET https://bitcointalk.org/index.php?board=57.0 failed: 403 Client Error: Forbi)', 'Economics': 'failed (GET https://bitcointalk.org/index"
   },
   "StockTwits": {
@@ -3945,94 +3877,94 @@
   },
   "News RSS": {
    "ok": true,
-   "secs": 1.2,
+   "secs": 1.6,
    "detail": {
-    "CoinDesk": "ok (8)",
-    "Cointelegraph": "ok (6)",
-    "Decrypt": "ok (8)",
+    "CoinDesk": "ok (5)",
+    "Cointelegraph": "ok (7)",
+    "Decrypt": "ok (4)",
     "Bitcoin Magazine": "ok (10)",
-    "The Block": "ok (7)",
-    "CryptoSlate": "ok (5)",
-    "Google News": "ok (97)"
+    "The Block": "ok (5)",
+    "CryptoSlate": "ok (4)",
+    "Google News": "ok (99)"
    }
   }
  },
  "signal": {
-  "score": -13.5,
+  "score": -3.8,
   "label": "Neutral / mixed",
   "confidence": "Low",
   "agreement_pct": 45,
   "components": {
    "trend": {
-    "score": -0.973,
-    "why": "Price is -30.4% vs 50-day and -36.9% vs 200-day average",
+    "score": -0.96,
+    "why": "Price is -25.8% vs 50-day and -33.3% vs 200-day average",
     "raw": null,
     "weight": 1.5
    },
    "momentum": {
-    "score": -0.35,
-    "why": "30-day return -33.0%, MACD histogram positive",
+    "score": -0.325,
+    "why": "30-day return -28.7%, MACD histogram positive",
     "raw": null,
     "weight": 1.0
    },
    "mean_reversion": {
-    "score": 0.148,
-    "why": "RSI(14) 27 \u2014 oversold",
-    "raw": 27.04648748362075,
+    "score": 0.0,
+    "why": "RSI(14) 34 \u2014 neutral zone",
+    "raw": 33.77705878003478,
     "weight": 0.75
    },
    "social_sentiment": {
-    "score": 0.333,
-    "why": "Forum mood +0.12 (+0.04 vs 7-day avg)",
-    "raw": 0.12068763649008926,
+    "score": 0.769,
+    "why": "Forum mood +0.26 (+0.17 vs 7-day avg)",
+    "raw": 0.2631550256901167,
     "weight": 1.0
    },
    "news_sentiment": {
-    "score": -0.768,
-    "why": "Headline tone -0.25 across 141 stories",
-    "raw": -0.2539510638297872,
+    "score": -0.416,
+    "why": "Headline tone -0.11 across 134 stories",
+    "raw": -0.1108179104477612,
     "weight": 0.75
    },
    "fear_greed_contrarian": {
     "score": 1.0,
-    "why": "Fear & Greed 6 (Extreme Fear) \u2014 read contrarian",
-    "raw": 6,
+    "why": "Fear & Greed 8 (Extreme Fear) \u2014 read contrarian",
+    "raw": 8,
     "weight": 1.0
    },
    "funding_contrarian": {
-    "score": 0.166,
+    "score": 0.165,
     "why": "Perp funding +7.5%/yr (neutral \u2248 10%) \u2014 hot funding = crowded longs",
-    "raw": 0.0748969733469872,
+    "raw": 0.07502785470448371,
     "weight": 1.0
    },
    "long_short_contrarian": {
-    "score": -0.992,
-    "why": "Long/short account ratio 3.02 (OKX accounts (1D))",
-    "raw": 3.02,
+    "score": -0.937,
+    "why": "Long/short account ratio 2.34 (OKX accounts (1D))",
+    "raw": 2.34,
     "weight": 0.5
    },
    "options_put_call": {
-    "score": 0.566,
-    "why": "Deribit put/call OI 0.81 \u2014 heavy put hedging is read contrarian",
-    "raw": 0.81363976787844,
+    "score": 0.544,
+    "why": "Deribit put/call OI 0.80 \u2014 heavy put hedging is read contrarian",
+    "raw": 0.8031846382149435,
     "weight": 0.5
    },
    "orderbook_imbalance": {
-    "score": -0.051,
-    "why": "Resting bids vs asks within \u00b12%: -3% imbalance",
-    "raw": -0.025475781216354035,
+    "score": 0.117,
+    "why": "Resting bids vs asks within \u00b12%: +6% imbalance",
+    "raw": 0.05868766345461017,
     "weight": 0.75
    },
    "taker_flow": {
-    "score": 0.111,
-    "why": "Aggressive buys vs sells (Binance spot, last 24h): +2.8%",
-    "raw": 0.027817818818335602,
+    "score": 0.6,
+    "why": "Aggressive buys vs sells (Binance spot, last 24h): +15.0%",
+    "raw": 0.14989968361580164,
     "weight": 0.75
    },
    "etf_flows": {
-    "score": -0.477,
-    "why": "US spot-ETF net flows, last 5 days: $-778M",
-    "raw": -777.8,
+    "score": -0.593,
+    "why": "US spot-ETF net flows, last 5 days: $-1,023M",
+    "raw": -1022.8,
     "weight": 1.0
    }
   },
@@ -4040,22 +3972,23 @@
   "levels": {
    "support": [
     {
-     "price": 42125.0,
-     "usd": 18782503.716802366,
-     "btc": 446.6883741699993,
+     "price": 46125.0,
+     "usd": 32919665.65475592,
+     "btc": 713.3049819599988,
      "exchanges": [
       "Binance",
       "Bitstamp",
       "Coinbase",
       "Gemini",
-      "Kraken"
+      "Kraken",
+      "OKX"
      ],
-     "dist_pct": -4.027867801093333
+     "dist_pct": -0.2589483130517545
     },
     {
-     "price": 42375.0,
-     "usd": 11137986.46636693,
-     "btc": 263.2704837800005,
+     "price": 45875.0,
+     "usd": 16637982.201046519,
+     "btc": 362.6835836500006,
      "exchanges": [
       "Binance",
       "Bitstamp",
@@ -4063,12 +3996,12 @@
       "Gemini",
       "Kraken"
      ],
-     "dist_pct": -3.4583002509514515
+     "dist_pct": -0.7995502192140735
     },
     {
-     "price": 43625.0,
-     "usd": 9567077.036509827,
-     "btc": 219.36180359000122,
+     "price": 45125.0,
+     "usd": 6956368.1489804,
+     "btc": 154.2343270599998,
      "exchanges": [
       "Binance",
       "Bitstamp",
@@ -4076,14 +4009,14 @@
       "Gemini",
       "Kraken"
      ],
-     "dist_pct": -0.6104625002420594
+     "dist_pct": -2.421355937701042
     }
    ],
    "resistance": [
     {
-     "price": 44125.0,
-     "usd": 24633628.251603123,
-     "btc": 558.6560720100002,
+     "price": 46375.0,
+     "usd": 31691638.836954325,
+     "btc": 683.6421796200019,
      "exchanges": [
       "Binance",
       "Bitstamp",
@@ -4092,26 +4025,12 @@
       "Kraken",
       "OKX"
      ],
-     "dist_pct": 0.5286726000417019
+     "dist_pct": 0.2816535931105646
     },
     {
-     "price": 43875.0,
-     "usd": 12870473.583451698,
-     "btc": 292.8198039900004,
-     "exchanges": [
-      "Binance",
-      "Bitstamp",
-      "Coinbase",
-      "Gemini",
-      "Kraken",
-      "OKX"
-     ],
-     "dist_pct": -0.04089495010017874
-    },
-    {
-     "price": 45375.0,
-     "usd": 10491318.377709894,
-     "btc": 231.65501411000074,
+     "price": 46625.0,
+     "usd": 11306453.494435936,
+     "btc": 242.61208950000096,
      "exchanges": [
       "Binance",
       "Bitstamp",
@@ -4119,11 +4038,24 @@
       "Gemini",
       "Kraken"
      ],
-     "dist_pct": 3.376510350751105
+     "dist_pct": 0.8222554992728837
+    },
+    {
+     "price": 46875.0,
+     "usd": 6832142.06513843,
+     "btc": 145.83807151000028,
+     "exchanges": [
+      "Binance",
+      "Bitstamp",
+      "Coinbase",
+      "Gemini",
+      "Kraken"
+     ],
+     "dist_pct": 1.3628574054352027
     }
    ]
   }
  },
- "brief": "### Bottom line\nComposite reading is -14 (Neutral / mixed, low confidence; 45% of active inputs agree).\n### Supporting the bulls\n- Fear & Greed 6 (Extreme Fear) \u2014 read contrarian\n- Forum mood +0.12 (+0.04 vs 7-day avg)\n- Deribit put/call OI 0.81 \u2014 heavy put hedging is read contrarian\n### Supporting the bears\n- Price is -30.4% vs 50-day and -36.9% vs 200-day average\n- Headline tone -0.25 across 141 stories\n- Long/short account ratio 3.02 (OKX accounts (1D))\n### What the crowd is talking about\n- Price targets / levels: 21 mentions, tone -0.33\n- ETFs / institutions: 17 mentions, tone -0.47\n- Fed / rates / macro: 14 mentions, tone -0.28\n- Whales / treasuries: 8 mentions, tone -0.19\n### Levels to watch (largest resting liquidity)\n- Bid wall \u2248 $42,125 ($18.8M)\n- Bid wall \u2248 $42,375 ($11.1M)\n- Ask wall \u2248 $44,125 ($24.6M)\n- Ask wall \u2248 $43,875 ($12.9M)\n_Add an ANTHROPIC_API_KEY to replace this rules-based note with an AI-written analyst brief._",
+ "brief": "### Bottom line\nComposite reading is -4 (Neutral / mixed, low confidence; 45% of active inputs agree).\n### Supporting the bulls\n- Fear & Greed 8 (Extreme Fear) \u2014 read contrarian\n- Forum mood +0.26 (+0.17 vs 7-day avg)\n- Aggressive buys vs sells (Binance spot, last 24h): +15.0%\n### Supporting the bears\n- Price is -25.8% vs 50-day and -33.3% vs 200-day average\n- US spot-ETF net flows, last 5 days: $-1,023M\n- Long/short account ratio 2.34 (OKX accounts (1D))\n### What the crowd is talking about\n- Price targets / levels: 22 mentions, tone -0.08\n- Leverage / liquidations: 9 mentions, tone -0.19\n- ETFs / institutions: 9 mentions, tone -0.13\n- Whales / treasuries: 8 mentions, tone +0.19\n### Levels to watch (largest resting liquidity)\n- Bid wall \u2248 $46,125 ($32.9M)\n- Bid wall \u2248 $45,875 ($16.6M)\n- Ask wall \u2248 $46,375 ($31.7M)\n- Ask wall \u2248 $46,625 ($11.3M)\n_Add an ANTHROPIC_API_KEY to replace this rules-based note with an AI-written analyst brief._",
  "brief_source": "rules"
 }
