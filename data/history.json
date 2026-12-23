@@ -478,5 +478,20 @@
   "ob_imbalance_2": -0.0002206613108476841,
   "taker_imbalance": -0.10140475703082072,
   "etf_5d": -575.0
+ },
+ {
+  "date": "2026-12-23",
+  "price": 46971,
+  "score": -7.6,
+  "label": "Neutral / mixed",
+  "social_sentiment": 0.15342120795505726,
+  "news_sentiment": 0.024103759398496245,
+  "social_n": 30,
+  "fear_greed": 10,
+  "funding_ann": 0.09208173997134857,
+  "oi_usd": 4534935759.828913,
+  "ob_imbalance_2": -0.006309981364105966,
+  "taker_imbalance": 0.01809467029405867,
+  "etf_5d": -370.7
  }
 ]
